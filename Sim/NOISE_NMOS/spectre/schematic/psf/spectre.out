@@ -5,20 +5,26 @@ Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved worldwi
 
 Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
 
-User: saul   Host: edatools   HostID: 11AC0200   PID: 12824
-Memory  available: 25.0124 GB  physical: 27.3104 GB
+User: saul   Host: ees_research_saul   HostID: 11AC0300   PID: 223375
+Memory  available: 454.3503 GB  physical: 540.9165 GB
 Linux   : Rocky Linux release 8.10 (Green Obsidian)
-CPU Type: 11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz
-All processors running at 3600.0 MHz
-        Socket: Processors
-        0:       0,  1,  2,  3,  4,  5,  6,  7,  8,  9
-                10, 11, 12, 13, 14, 15
+CPU Type: Intel(R) Xeon(R) CPU E5-2690 v3 @ 2.60GHz
+        Socket: Processors [Frequency] (Hyperthreaded Processor)
+        0:       0 [1597.3] ( 24 ),  1 [1200.0] ( 25 ),  2 [1200.0] ( 26 )
+                 3 [1200.0] ( 27 ),  4 [2600.3] ( 28 ),  5 [1900.0] ( 29 )
+                 6 [1200.0] ( 30 ),  7 [1200.0] ( 31 ),  8 [1200.0] ( 32 )
+                 9 [1300.0] ( 33 ), 10 [2400.0] ( 34 ), 11 [1200.0] ( 35 )
+        1:      12 [1200.0] ( 36 ), 13 [3500.0] ( 37 ), 14 [1200.0] ( 38 )
+                15 [1200.0] ( 39 ), 16 [1200.0] ( 40 ), 17 [2600.1] ( 41 )
+                18 [3500.0] ( 42 ), 19 [1200.0] ( 43 ), 20 [1200.0] ( 44 )
+                21 [1200.0] ( 45 ), 22 [1800.0] ( 46 ), 23 [1200.0] ( 47 )
         
-System load averages (1min, 5min, 15min) : 4.8 %, 4.5 %, 4.0 %
+System load averages (1min, 5min, 15min) : 5.3 %, 6.8 %, 11.3 %
+Hyperthreading is enabled
 HPC is enabled
 
 
-Simulating `input.scs' on edatools at 10:09:22 AM, Wed Nov 12, 2025 (process id: 12824).
+Simulating `input.scs' on ees_research_saul at 12:21:18 PM, Thur Nov 12, 2026 (process id: 223375).
 Current working directory: /home/saul/projects/FIL3601/Sim/NOISE_NMOS/spectre/schematic/netlist
 Command line:
     /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre -64  \
@@ -27,10 +33,10 @@ Command line:
         +adespetkn=adespe
 
 Licensing Information:
-[10:09:22.188785] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
+[12:21:18.188793] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
 
 Licensing Information:
-[10:09:22.169075] Periodic Lic check successful
+[12:21:18.118122] Periodic Lic check successful
 
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
@@ -303,10 +309,10 @@ Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/phot
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/tm_pho.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphoa.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dpho.va
-Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/discipline.h
-Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/disciplines.vams
 Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.h
 Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/constants.vams
+Reading link:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/discipline.h
+Reading file:  /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/spectre/etc/ahdl/disciplines.vams
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphob.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/dphoc.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/photo/iphoto_uv.va
@@ -392,22 +398,22 @@ Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mode
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rmtpl.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/pfuse.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/s_res.scs
-Time for NDB Parsing: CPU = 259.493 ms, elapsed = 806.183 ms.
-Time accumulated: CPU = 408.184 ms, elapsed = 806.184 ms.
-Peak resident memory used = 202 Mbytes.
+Time for NDB Parsing: CPU = 339.324 ms, elapsed = 544.998 ms.
+Time accumulated: CPU = 473.527 ms, elapsed = 545.001 ms.
+Peak resident memory used = 178 Mbytes.
 
-Time for Elaboration: CPU = 12.961 ms, elapsed = 14.1559 ms.
-Time accumulated: CPU = 421.23 ms, elapsed = 820.488 ms.
-Peak resident memory used = 212 Mbytes.
+Time for Elaboration: CPU = 22.13 ms, elapsed = 23.0689 ms.
+Time accumulated: CPU = 495.761 ms, elapsed = 568.174 ms.
+Peak resident memory used = 189 Mbytes.
 
 
 Notice from spectre during hierarchy flattening.
     The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
 
 
-Time for EDB Visiting: CPU = 753 us, elapsed = 992.06 us.
-Time accumulated: CPU = 422.071 ms, elapsed = 821.619 ms.
-Peak resident memory used = 214 Mbytes.
+Time for EDB Visiting: CPU = 835 us, elapsed = 833.988 us.
+Time accumulated: CPU = 496.69 ms, elapsed = 569.102 ms.
+Peak resident memory used = 190 Mbytes.
 
 
 Notice from spectre during initial setup.
@@ -463,9 +469,9 @@ Output statements:
 Notice from spectre during initial setup.
     APS enabled.
 
-Time for parsing: CPU = 1.891 ms, elapsed = 11.2991 ms.
-Time accumulated: CPU = 424.028 ms, elapsed = 833.023 ms.
-Peak resident memory used = 217 Mbytes.
+Time for parsing: CPU = 1.804 ms, elapsed = 2.34199 ms.
+Time accumulated: CPU = 498.601 ms, elapsed = 571.551 ms.
+Peak resident memory used = 193 Mbytes.
 
 ~~~~~~~~~~~~~~~~~~~~~~
 Pre-Simulation Summary
@@ -480,8 +486,8 @@ Noise Analysis `noise': freq = (10 mHz -> 100 GHz)
 Notice from spectre during DC analysis, during Noise analysis `noise'.
     Bad pivoting is found during DC analysis. Option dc_pivot_check=yes is recommended for possible improvement of convergence.
 
-Convergence achieved in 8 iterations.
-DC simulation time: CPU = 558 us, elapsed = 838.041 us.
+Convergence achieved in 6 iterations.
+DC simulation time: CPU = 520 us, elapsed = 519.991 us.
 
 Opening the PSF file ../psf/noise.noise ...
     noise: freq = 22.39 mHz   (2.69 %), step = 2.435 mHz    (385 m%)
@@ -738,11 +744,11 @@ Opening the PSF file ../psf/noise.noise ...
     noise: freq = 79.43 GHz   (99.2 %), step = 8.638 GHz    (385 m%)
     noise: freq = 89.13 GHz   (99.6 %), step = 9.692 GHz    (385 m%)
     noise: freq = 100 GHz      (100 %), step = 10.87 GHz    (385 m%)
-Accumulated DC solution time =            1.01304 ms.
-Intrinsic noise analysis time =              100.667 ms.
-Total time required for noise analysis `noise': CPU = 8.364 ms, elapsed = 101.799 ms, util. = 8.22%.
-Time accumulated: CPU = 439.772 ms, elapsed = 946.449 ms.
-Peak resident memory used = 220 Mbytes.
+Accumulated DC solution time =            575.066 us.
+Intrinsic noise analysis time =              23.103 ms.
+Total time required for noise analysis `noise': CPU = 11.893 ms, elapsed = 23.736 ms, util. = 50.1%.
+Time accumulated: CPU = 523.141 ms, elapsed = 608.611 ms.
+Peak resident memory used = 197 Mbytes.
 
 modelParameter: writing model parameter values to rawfile.
 
@@ -764,14 +770,14 @@ subckts: writing subcircuits to rawfile.
 Opening the PSFASCII file ../psf/subckts.info.subckts ...
 Licensing Information:
 Lic Summary:
-[10:09:23.262307] Cdslmd servers:3000@lic08.ug.kth.se
-[10:09:23.262360] Feature usage summary:
-[10:09:23.262360] Virtuoso_Multi_mode_Simulation
+[12:21:19.118728] Cdslmd servers:3000@lic08.ug.kth.se
+[12:21:19.118761] Feature usage summary:
+[12:21:19.118762] Virtuoso_Multi_mode_Simulation
 
 
-Aggregate audit (10:09:23 AM, Wed Nov 12, 2025):
-Time used: CPU = 457 ms, elapsed = 1.01 s, util. = 45.3%.
-Time spent in licensing: elapsed = 254 ms, percentage of total = 25.2%.
-Peak memory used = 222 Mbytes.
-Simulation started at: 10:09:22 AM, Wed Nov 12, 2025, ended at: 10:09:23 AM, Wed Nov 12, 2025, with elapsed time (wall clock): 1.01 s.
+Aggregate audit (12:21:19 PM, Thur Nov 12, 2026):
+Time used: CPU = 541 ms, elapsed = 632 ms, util. = 85.5%.
+Time spent in licensing: elapsed = 49.5 ms, percentage of total = 7.83%.
+Peak memory used = 200 Mbytes.
+Simulation started at: 12:21:18 PM, Thur Nov 12, 2026, ended at: 12:21:19 PM, Thur Nov 12, 2026, with elapsed time (wall clock): 632 ms.
 spectre completes with 0 errors, 0 warnings, and 5 notices.

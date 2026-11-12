@@ -14,5 +14,5 @@
 ( model
 ( "LAB2/NOISE_NMOS/schematic" "NOISE_NMOS" )
  )
-( "NOISE_NMOS" "ihnl/cds0/map" )
+( "NOISE_NMOS" "ihnl/cds2/map" )
  )

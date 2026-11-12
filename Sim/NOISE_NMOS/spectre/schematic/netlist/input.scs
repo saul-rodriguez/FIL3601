@@ -1,11 +1,11 @@
 // Generated for: spectre
-// Generated on: Nov 12 13:32:13 2025
+// Generated on: Nov 12 12:21:17 2026
 // Design library name: LAB2
 // Design cell name: NOISE_NMOS
 // Design view name: schematic
 simulator lang=spectre
 global 0
-parameters VDS=0.9 IDS=0.0001 WF=8e-06 L=1e-06 NF=40
+parameters VDS=0.5 IDS=1e-06 WF=1e-06 L=1.8e-07 NF=1
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs" section=tm

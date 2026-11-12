@@ -1,13 +1,13 @@
-// Point Netlist Generated on: Nov  9 16:11:43 2025
+// Point Netlist Generated on: Nov 12 11:47:04 2026
 // Generated for: spectre
-// Design Netlist Generated on: Nov  9 15:51:49 2025
+// Design Netlist Generated on: Nov 12 10:06:47 2026
 // Design library name: LAB2
 // Design cell name: transconductance
 // Design view name: schematic
 simulator lang=spectre
 global 0
-parameters temperature=27 gm=0.227m IT=0 cdb1=773.6f cds1=454.7f \
-    cgb1=160.82f cgd1=24.60f cgs1=111.69f gm1=1000 rds1=23885929.34 VIN=1
+parameters temperature=27 gm=0.227m IT=0 cdb1=77.36f cds1=45.47f \
+    cgb1=160.82f cgd1=26.4f cgs1=111.69f gm1=1000 rds1=23885929.34 VIN=1
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs" section=tm

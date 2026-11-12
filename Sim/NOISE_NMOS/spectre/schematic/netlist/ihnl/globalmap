@@ -1,5 +1,6 @@
 CADENCE IHNL11140
 $model
+DAY5/NOISE_NMOS/schematic NOISE_NMOS_schematic
 LAB2/NOISE_NMOS/schematic NOISE_NMOS
 $endmodel
 $net

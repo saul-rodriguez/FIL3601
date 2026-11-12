@@ -5,7 +5,7 @@
 // Design view name: schematic
 simulator lang=spectre
 global 0
-parameters WF=8e-06 VDS=0.5 NF=10 L=1e-06 IDS=1e-05 WFP=8e-06 VDSP=0.9 \
+parameters WF=1e-06 VDS=0.5 NF=1 L=1.8e-07 IDS=1e-06 WFP=8e-06 VDSP=0.9 \
     NFP=10 LP=2.5e-07 IDSP=1e-05
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
 include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
