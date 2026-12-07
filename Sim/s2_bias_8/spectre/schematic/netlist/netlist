@@ -1,0 +1,31 @@
+
+// Library name: EX1
+// Cell name: s2_bias_8
+// View name: schematic
+I2 (0 net24) isource dc=IN_DC mag=IN type=sine
+R3 (net15 0) resistor r=50
+R1 (net4 net3) resistor r=100k
+R2 (net3 0) resistor r=400
+R0 (net24 0) resistor r=10k
+C3 (net4 net24) capacitor c=1u
+C1 (net4 net3) capacitor c=50f
+C0 (net24 0) capacitor c=10p
+IPRB0 (net6 net15) iprobe
+I22 (net9 net1) isource dc=2.6m type=dc
+I25 (net3 0) isource dc=70.00u type=dc
+I21 (net9 net18) isource dc=1m type=dc
+M1 (net18 net11 net16 net16) nel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20) xf_subext=0
+M0 (net16 net4 0 0) nel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20) xf_subext=0
+V9 (net9 0) vsource dc=1.8 type=dc
+V1 (net11 0) vsource dc=891.7m type=dc
+V8 (net13 0) vsource dc=800.0m type=dc
+M3 (net3 net13 net1 net1) pel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20)
+M2 (net6 net18 net1 net1) pel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20)

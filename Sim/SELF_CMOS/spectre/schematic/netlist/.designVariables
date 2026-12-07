@@ -1,2 +1,2 @@
-parameters WF=1e-06 VDS=0.5 NF=1 L=1.8e-07 IDS=1e-06 WFP=8e-06 VDSP=0.9 \
-    NFP=10 LP=2.5e-07 IDSP=1e-05
+parameters WF=1e-05 VDS=0.6 NF=20 L=2.5e-07 IDS=0.002 WFP=1e-05 VDSP=0.6 \
+    NFP=20 LP=2.5e-07 IDSP=0.0005

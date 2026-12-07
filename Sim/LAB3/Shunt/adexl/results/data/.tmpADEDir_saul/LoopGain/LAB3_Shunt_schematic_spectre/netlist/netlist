@@ -19,7 +19,7 @@ ends MOS_AC
 // View name: schematic
 R2 (0 VG) resistor r=100k
 R0 (VG VOUT) resistor r=1M
-C2 (VG VOUT) capacitor c=30f
+C2 (VG net1) capacitor c=31.2f
 C1 (VG 0) capacitor c=2p
 C0 (VOUT 0) capacitor c=100f
 I5 (0 VG) isource mag=IS type=sine

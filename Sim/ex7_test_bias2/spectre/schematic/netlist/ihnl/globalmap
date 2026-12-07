@@ -1,0 +1,9 @@
+CADENCE IHNL11140
+$model
+TEST/ex7_test_bias2/schematic ex7_test_bias2
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+$endparam

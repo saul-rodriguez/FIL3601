@@ -1,0 +1,27 @@
+
+// Library name: DAY2
+// Cell name: MOS_AC
+// View name: schematic
+subckt MOS_AC D G S
+parameters _par0 rds cgb cgs cgd cdb cds
+    G0 (D S G S) vccs gm=_par0
+    R0 (D S) resistor r=rds
+    C6 (G S) capacitor c=cgb
+    C5 (G S) capacitor c=cgs
+    C4 (G D) capacitor c=cgd
+    C3 (D S) capacitor c=cdb
+    C0 (D S) capacitor c=cds
+ends MOS_AC
+// End of subcircuit definition.
+
+// Library name: DAY8
+// Cell name: trans_small_signal
+// View name: schematic
+I40 (VOUT 0) isource mag=IT type=sine
+I39 (0 VB) isource mag=IN type=sine
+I37 (VOUT VB 0) MOS_AC _par0=gm1 rds=rds1 cgb=cgb1 cgs=cgs1 cgd=cgd1 \
+        cdb=cdb1 cds=cds1
+R0 (VB VOUT) resistor r=100K
+R1 (0 VB) resistor r=100K
+C0 (VB VOUT) capacitor c=25f
+C3 (VOUT 0) capacitor c=100f

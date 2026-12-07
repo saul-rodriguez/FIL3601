@@ -1,0 +1,20 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "trans_small_signal"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/DAY8/trans_small_signal/adexl/results/data/Interactive.56/1/Closed_loop/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "DAY8/trans_small_signal/schematic" "trans_small_signal" )
+( "DAY2/MOS_AC/schematic" "MOS_AC" )
+ )
+( "trans_small_signal" "ihnl/cds1/map" )
+( "MOS_AC" "ihnl/cds0/map" )
+ )

@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Generated on: Dec  7 07:16:43 2026
+// Design library name: TEST
+// Design cell name: ex7_test_bias2
+// Design view name: schematic
+simulator lang=spectre
+global 0

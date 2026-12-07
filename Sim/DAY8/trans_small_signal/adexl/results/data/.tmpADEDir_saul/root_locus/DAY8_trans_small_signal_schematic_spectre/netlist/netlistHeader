@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Design Netlist Generated on: Nov 20 12:58:16 2026
+// Design library name: DAY8
+// Design cell name: trans_small_signal
+// Design view name: schematic
+simulator lang=spectre
+global 0

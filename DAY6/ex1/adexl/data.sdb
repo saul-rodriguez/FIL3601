@@ -222,11 +222,12 @@
 		</plottingoptions>
 		<jobpolicyname>ADE XL Default</jobpolicyname>
 		<disabledtests>
+			<test>SR</test>
 			<test>1k</test>
 		</disabledtests>
 	</active>
 	<history>History
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.58
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.84
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -260,7 +261,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>1k_none_Interactive.58</value>
+								<value>1k_none_Interactive.84</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -310,7 +311,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>3M_DAY6:ex1:1:1_state_Interactive.58</value>
+								<value>3M_DAY6:ex1:1:1_state_Interactive.84</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -365,1979 +366,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>SR_3M:1_state_Interactive.58</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var enabled="0">FREQ
-						<value>1k</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VPULSE
-						<value>500m</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests>
-					<test>1k</test>
-					<test>SR</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Mar 8 10:30:32 2025</timestamp>
-			<uuid>{301e47d8-fee4-4b85-9eca-34437a8376fb}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.58.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.58.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/s2424_saul_103032244</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.58</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.58</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.58.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.58.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.59
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">1k
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>1k_none_Interactive.59</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">3M
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M_DAY6:ex1:1:1_state_Interactive.59</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY6:ex1:1:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">SR
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-							<output>SR
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>SR_3M:1_state_Interactive.59</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var enabled="0">FREQ
-						<value>1k</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VPULSE
-						<value>500m</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests>
-					<test>SR</test>
-					<test>3M</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 17 11:36:22 2025</timestamp>
-			<uuid>{e975cb69-1060-47de-af37-e2b2401c23d9}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.59.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.59.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_113622578</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.59</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.59</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.59.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.59.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.60
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">1k
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>1k_none_Interactive.60</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">3M
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M_DAY6:ex1:1:1_state_Interactive.60</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY6:ex1:1:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">SR
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-							<output>SR
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>SR_3M:1_state_Interactive.60</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var enabled="0">FREQ
-						<value>1k</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VPULSE
-						<value>500m</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests>
-					<test>SR</test>
-					<test>3M</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 17 11:38:30 2025</timestamp>
-			<uuid>{542a4f16-3847-4d2e-93cd-ef83b676615e}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.60.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.60.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_113831003</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.60</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.60</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.60.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.60.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.61
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">1k
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>1k_none_Interactive.61</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">3M
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M_DAY6:ex1:1:1_state_Interactive.61</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY6:ex1:1:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">SR
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-							<output>SR
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>SR_3M:1_state_Interactive.61</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var enabled="0">FREQ
-						<value>1k</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VPULSE
-						<value>500m</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests>
-					<test>SR</test>
-					<test>3M</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 17 11:39:01 2025</timestamp>
-			<uuid>{8f3c0c01-3321-4586-b5e6-8cf0345e955b}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.61.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.61.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_113901113</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.61</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.61</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.61.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.61.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.62
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">1k
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>1k_none_Interactive.62</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">3M
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M_DAY6:ex1:1:1_state_Interactive.62</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY6:ex1:1:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">SR
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-							<output>SR
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>SR_3M:1_state_Interactive.62</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var enabled="0">FREQ
-						<value>1k</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VPULSE
-						<value>500m</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests>
-					<test>3M</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 17 11:43:05 2025</timestamp>
-			<uuid>{756100f5-cee3-45a4-84bc-b729ef3f915f}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.62.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.62.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_114305836</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.62</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.62</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.62.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.62.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.63
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">1k
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>1k_none_Interactive.63</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">3M
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M_DAY6:ex1:1:1_state_Interactive.63</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY6:ex1:1:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">SR
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-							<output>SR
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>SR_3M:1_state_Interactive.63</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var enabled="0">FREQ
-						<value>1k</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VPULSE
-						<value>500m</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests>
-					<test>3M</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 17 13:39:42 2025</timestamp>
-			<uuid>{ebc24ad9-372c-4cbe-826e-27953036177d}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.63.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.63.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_133942516</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.63</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.63</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.63.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.63.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.64
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">1k
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>1k_none_Interactive.64</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">3M
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M_DAY6:ex1:1:1_state_Interactive.64</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY6:ex1:1:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">SR
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-							<output>SR
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>SR_3M:1_state_Interactive.64</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var enabled="0">FREQ
-						<value>1k</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>500m</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VPULSE
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests>
-					<test>3M</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 17 13:42:34 2025</timestamp>
-			<uuid>{9b12eb42-dd9f-460c-beb2-ab5506487336}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.64.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.64.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_134234282</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.64</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.64</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.64.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.64.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.65
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">1k
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>1k_none_Interactive.65</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">3M
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M_DAY6:ex1:1:1_state_Interactive.65</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY6:ex1:1:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">SR
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-							<output>SR
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>SR_3M:1_state_Interactive.65</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<vars>
-					<var enabled="0">FREQ
-						<value>1k</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VIN
-						<value>500m</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-					<var enabled="0">VPULSE
-						<value>0</value>
-						<dependentTests>
-							<dependentTest enabled="0">1k</dependentTest>
-							<dependentTest enabled="0">3M</dependentTest>
-							<dependentTest enabled="0">SR</dependentTest>
-						</dependentTests>
-					</var>
-				</vars>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<plottingoptions>
-					<plottingoption>plottingmode
-						<value>New Win</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>yes</value>
-					</plottingoption>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-				</plottingoptions>
-				<jobpolicyname>ADE XL Default</jobpolicyname>
-				<disabledtests>
-					<test>3M</test>
-				</disabledtests>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Nov 17 13:43:44 2025</timestamp>
-			<uuid>{e4b07dab-c9c8-4660-a41a-253159e8eb00}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.65.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.65.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_134344356</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.65</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.65</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.65.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.65.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.66
-			<checkpoint>
-				<corners>
-					<corner enabled="1">_default</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">1k
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>1k_none_Interactive.66</value>
-							</option>
-						</tooloptions>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">3M
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>3M_DAY6:ex1:1:1_state_Interactive.66</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</tooloptions>
-						<prerunscript>0</prerunscript>
-						<origoptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>DAY6:ex1:1:1_state</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">SR
-						<tool>ADE</tool>
-						<outputs>
-							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
-								<evalType>point</evalType>
-							</output>
-							<output>dB20(VF("/VOUT"))
-								<evalType>point</evalType>
-							</output>
-							<output>SR
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-						<tooloptions>
-							<option>cell
-								<value>ex1</value>
-							</option>
-							<option>lib
-								<value>DAY6</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>state
-								<value>SR_3M:1_state_Interactive.66</value>
+								<value>SR_3M:1_state_Interactive.84</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2422,29 +451,30 @@
 				<jobpolicyname>ADE XL Default</jobpolicyname>
 				<disabledtests>
 					<test>1k</test>
+					<test>SR</test>
 				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 17 13:45:42 2025</timestamp>
-			<uuid>{5e1f72d5-f465-48a7-bd3d-02128c461b2f}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.66.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.66.rdb</simresults>
+			<timestamp>Nov 16 06:59:43 2026</timestamp>
+			<uuid>{e47e1f36-aad4-4cc2-815a-852c0368a972}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.84.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.84.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_134542047</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.66</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.66</simdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_065943466</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.84</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.84</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.66.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.66.log</runlogfile>
+			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.84.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.84.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.67
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.85
 			<checkpoint>
 				<corners>
 					<corner enabled="1">_default</corner>
@@ -2478,7 +508,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>1k_none_Interactive.67</value>
+								<value>1k_none_Interactive.85</value>
 							</option>
 						</tooloptions>
 						<origoptions>
@@ -2528,7 +558,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>3M_DAY6:ex1:1:1_state_Interactive.67</value>
+								<value>3M_DAY6:ex1:1:1_state_Interactive.85</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2583,7 +613,7 @@
 								<value>spectre</value>
 							</option>
 							<option>state
-								<value>SR_3M:1_state_Interactive.67</value>
+								<value>SR_3M:1_state_Interactive.85</value>
 							</option>
 							<option>view
 								<value>schematic</value>
@@ -2668,25 +698,2002 @@
 				<jobpolicyname>ADE XL Default</jobpolicyname>
 				<disabledtests>
 					<test>1k</test>
+					<test>SR</test>
 				</disabledtests>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Nov 17 13:58:24 2025</timestamp>
-			<uuid>{d0cc5f9e-c417-4188-be21-bef6553915c7}</uuid>
-			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.67.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.67.rdb</simresults>
+			<timestamp>Nov 16 07:00:40 2026</timestamp>
+			<uuid>{fd55c3f6-4bb9-4df1-afc9-f60b52785690}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.85.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.85.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/edatools_saul_135825020</localpsfdir>
-			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.67</psfdir>
-			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.67</simdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_070040860</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.85</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.85</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.67.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.67.log</runlogfile>
+			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.85.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.85.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.86
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">1k
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>1k_none_Interactive.86</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">3M
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M_DAY6:ex1:1:1_state_Interactive.86</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY6:ex1:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">SR
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+							<output>SR
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>SR_3M:1_state_Interactive.86</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">FREQ
+						<value>1k</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>500m</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VPULSE
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>1k</test>
+					<test>SR</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 16 07:02:09 2026</timestamp>
+			<uuid>{0302dffc-c181-4a4f-88e6-eb6447eb2e40}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.86.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.86.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_070209766</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.86</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.86</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.86.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.86.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.87
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">1k
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>1k_none_Interactive.87</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">3M
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M_DAY6:ex1:1:1_state_Interactive.87</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY6:ex1:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">SR
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+							<output>SR
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>SR_3M:1_state_Interactive.87</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">FREQ
+						<value>1k</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>500m</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VPULSE
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>1k</test>
+					<test>SR</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 16 07:03:03 2026</timestamp>
+			<uuid>{3c70d284-7423-4042-92f9-df04d8e7bbf6}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.87.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.87.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_070303899</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.87</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.87</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.87.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.87.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.88
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">1k
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>1k_none_Interactive.88</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">3M
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M_DAY6:ex1:1:1_state_Interactive.88</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY6:ex1:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">SR
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+							<output>SR
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>SR_3M:1_state_Interactive.88</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">FREQ
+						<value>1k</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>500m</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VPULSE
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>SR</test>
+					<test>3M</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 16 07:05:02 2026</timestamp>
+			<uuid>{e29e89c3-4b2f-4615-a71f-345820fff9b7}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.88.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.88.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_070503016</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.88</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.88</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.88.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.88.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.89
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">1k
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>1k_none_Interactive.89</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">3M
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M_DAY6:ex1:1:1_state_Interactive.89</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY6:ex1:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">SR
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+							<output>SR
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>SR_3M:1_state_Interactive.89</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">FREQ
+						<value>1k</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>500m</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VPULSE
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>3M</test>
+					<test>1k</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 16 10:57:00 2026</timestamp>
+			<uuid>{177dc993-51e1-496c-a2d4-1c9e2e506685}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.89.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.89.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_105700912</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.89</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.89</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.89.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.89.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.90
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">1k
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>1k_none_Interactive.90</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">3M
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M_DAY6:ex1:1:1_state_Interactive.90</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY6:ex1:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">SR
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+							<output>SR
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>SR_3M:1_state_Interactive.90</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">FREQ
+						<value>1k</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>500m</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VPULSE
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>3M</test>
+					<test>SR</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 16 10:59:52 2026</timestamp>
+			<uuid>{af527850-75b4-4ea0-b6bc-c19d263f9515}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.90.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.90.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_105952919</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.90</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.90</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.90.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.90.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.91
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">1k
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>1k_none_Interactive.91</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">3M
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M_DAY6:ex1:1:1_state_Interactive.91</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY6:ex1:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">SR
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+							<output>SR
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>SR_3M:1_state_Interactive.91</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">FREQ
+						<value>1k</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>500m</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VPULSE
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>SR</test>
+					<test>1k</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 16 11:01:01 2026</timestamp>
+			<uuid>{b73fb07f-57a8-47a6-8312-933051db8976}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.91.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.91.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_110101160</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.91</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.91</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.91.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.91.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.92
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">1k
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>1k_none_Interactive.92</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">3M
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M_DAY6:ex1:1:1_state_Interactive.92</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY6:ex1:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">SR
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+							<output>SR
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>SR_3M:1_state_Interactive.92</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">FREQ
+						<value>1k</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>500m</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VPULSE
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>SR</test>
+					<test>1k</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 16 11:02:42 2026</timestamp>
+			<uuid>{cd93f8d1-2f66-4b06-8d3e-b06f78d5590a}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.92.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.92.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_110242510</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.92</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.92</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.92.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.92.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="adexl" roOrView="view">Interactive.93
+			<checkpoint>
+				<corners>
+					<corner enabled="1">_default</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">1k
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>1k_none_Interactive.93</value>
+							</option>
+						</tooloptions>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">3M
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M_DAY6:ex1:1:1_state_Interactive.93</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>DAY6:ex1:1:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">SR
+						<tool>ADE</tool>
+						<outputs>
+							<output>dB20(leafValue(VF("/VOUT") "VPULSE" 0))
+								<evalType>point</evalType>
+							</output>
+							<output>dB20(VF("/VOUT"))
+								<evalType>point</evalType>
+							</output>
+							<output>SR
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+						<tooloptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>SR_3M:1_state_Interactive.93</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</tooloptions>
+						<prerunscript>0</prerunscript>
+						<origoptions>
+							<option>cell
+								<value>ex1</value>
+							</option>
+							<option>lib
+								<value>DAY6</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>state
+								<value>3M:1_state</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<vars>
+					<var enabled="0">FREQ
+						<value>1k</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VIN
+						<value>500m</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+					<var enabled="0">VPULSE
+						<value>0</value>
+						<dependentTests>
+							<dependentTest enabled="0">1k</dependentTest>
+							<dependentTest enabled="0">3M</dependentTest>
+							<dependentTest enabled="0">SR</dependentTest>
+						</dependentTests>
+					</var>
+				</vars>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<plottingoptions>
+					<plottingoption>plottingmode
+						<value>New Win</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>yes</value>
+					</plottingoption>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+				</plottingoptions>
+				<jobpolicyname>ADE XL Default</jobpolicyname>
+				<disabledtests>
+					<test>SR</test>
+					<test>1k</test>
+				</disabledtests>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Nov 16 11:04:57 2026</timestamp>
+			<uuid>{d29c6d57-7d73-408a-920d-395b629f3199}</uuid>
+			<resultsname>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.93.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/data/Interactive.93.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/ees_research_saul_saul_110457245</localpsfdir>
+			<psfdir>/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.93</psfdir>
+			<simdir>$AXL_PROJECT_DIR/DAY6/ex1/adexl/results/data/Interactive.93</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<runlog>/home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.93.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/data/Interactive.93.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>

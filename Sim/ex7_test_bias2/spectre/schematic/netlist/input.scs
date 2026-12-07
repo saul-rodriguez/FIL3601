@@ -1,0 +1,56 @@
+// Generated for: spectre
+// Generated on: Dec  7 07:16:43 2026
+// Design library name: TEST
+// Design cell name: ex7_test_bias2
+// Design view name: schematic
+simulator lang=spectre
+global 0
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/cap.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/dio.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mos.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/photo.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/res.scs" section=tm
+
+// Library name: TEST
+// Cell name: ex7_test_bias2
+// View name: schematic
+V5 (net6 net1) vsource dc=1 type=dc
+V3 (net4 0) vsource dc=1.8 type=dc
+M3 (net13 net8 net3 net3) pel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20)
+M2 (net2 net6 net3 net3) pel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20)
+I8 (net4 net8) isource dc=2m type=dc
+I7 (net13 0) isource dc=0 type=dc
+I3 (net2 0) isource dc=500.0u type=dc
+I2 (net4 net3) isource dc=1m type=dc
+M0 (net8 net2 net13 net13) nel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20) xf_subext=0
+R2 (net11 0) resistor r=100
+R1 (net5 0) resistor r=50
+R0 (net1 net10) resistor r=200
+V1 (net10 0) vsource mag=1 type=sine
+IPRB0 (net13 net5) iprobe
+C0 (net8 net11) capacitor c=1u
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../psf/sens.output" checklimitdest=psf 
+dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
+dcOpInfo info what=oppoint where=rawfile
+ac ac start=0.01 stop=200M dec=30 annotate=status 
+pz pz oprobe=IPRB0 iprobe=V1 freq=1 porti=1 
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+save IPRB0:in 
+saveOptions options save=allpub

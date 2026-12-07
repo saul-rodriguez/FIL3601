@@ -1,0 +1,10 @@
+CADENCE IHNL11140
+$model
+DAY8/trans_bias2/schematic trans_bias2
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+IN IN
+$endparam

@@ -1,0 +1,6 @@
+HEADER
+"PSFversion" "1.00"
+"I40n I39n" "analogLib_isin_spectre"
+"I37n" "MOS_AC"
+"R0n R1n" "analogLib_res_spectre"
+"C0n C3n" "analogLib_cap_spectre"

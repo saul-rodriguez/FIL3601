@@ -1,0 +1,11 @@
+CADENCE IHNL11140
+$model
+EX1/s2_bias_2/schematic s2_bias_2
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+IN IN
+IN_DC IN_DC
+$endparam

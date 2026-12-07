@@ -1,0 +1,10 @@
+HEADER
+"PSFversion" "1.00"
+"design" "(\"TEST\" \"ex7_test\" \"schematic\" \"\")"
+"simulator" "spectre"
+"temperature" "27"
+"host" ""
+"date" "Dec  7 06:58:22 2026"
+"title" ""
+"analysisList" "()"
+END

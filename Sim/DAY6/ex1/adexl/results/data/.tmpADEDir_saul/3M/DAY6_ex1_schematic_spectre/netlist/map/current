@@ -6,7 +6,7 @@
   stopList "spectre"
   globalList "gnd!"
   hierDelim "."
-  netlistDir "/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.67/1/3M/netlist"
+  netlistDir "/home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.93/1/3M/netlist"
  )
 ( net
 ( "gnd!" "0" )

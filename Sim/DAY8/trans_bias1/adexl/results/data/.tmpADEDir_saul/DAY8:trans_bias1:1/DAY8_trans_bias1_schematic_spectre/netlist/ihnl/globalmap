@@ -1,0 +1,11 @@
+CADENCE IHNL11140
+$model
+DAY8/trans_bias1/schematic trans_bias1
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+IN IN
+temperature temperature
+$endparam

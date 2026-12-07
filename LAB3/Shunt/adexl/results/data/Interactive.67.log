@@ -1,0 +1,28 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Fri Nov 20 18:34:43 2026 
+Best design point: 1
+Design specs: 
+	LoopGain	corner	Nominal - 
+Design parameters: 
+	cdb1		160f
+	cds1		46.01f
+	cgb1		160.4f
+	cgd1		26.4f
+	cgs1		112.8f
+	gm1 (local override)		227u
+	rds1		23.89M
+	IS (local override)		1
+	cdb2		36.3f
+	cds2		0
+	cgb2		36.3f
+	cgd2		25.6f
+	cgs2		28.61f
+	gm2		229.1u
+	rds2		200.8K
+
+Interactive.67
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.67 completed. 
+Current time: Fri Nov 20 18:34:46 2026 

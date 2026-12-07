@@ -1,0 +1,9 @@
+HEADER
+"PSFversion" "1.00"
+"V2n V3n V0n V6n V4n V5n" "analogLib_vdc_spectre"
+"M3n M2n" "PRIMLIB_pel_spectre"
+"I12n I15n I14n" "analogLib_idc_spectre"
+"M0n" "PRIMLIB_nel_spectre"
+"R2n R1n R0n" "analogLib_res_spectre"
+"V1n" "analogLib_vsin_spectre"
+"IPRB0n" "analogLib_iprobe_spectre"

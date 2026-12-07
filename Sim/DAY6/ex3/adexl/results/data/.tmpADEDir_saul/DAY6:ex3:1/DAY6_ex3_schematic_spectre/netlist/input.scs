@@ -1,6 +1,6 @@
-// Point Netlist Generated on: Nov 17 13:32:38 2025
+// Point Netlist Generated on: Nov 16 10:45:14 2026
 // Generated for: spectre
-// Design Netlist Generated on: Nov 17 13:32:38 2025
+// Design Netlist Generated on: Nov 16 10:45:14 2026
 // Design library name: DAY6
 // Design cell name: ex3
 // Design view name: schematic
@@ -23,7 +23,7 @@ M7 (net2 net2 0 0) nel w=10u l=2u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
         pd=2.096e-05 nrs=0.027 nrd=0.027 m=(4)*(1) par1=(4)*(1) \
         xf_subext=0
 M6 (VOUT net2 0 0) nel w=10u l=2u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
-        pd=2.096e-05 nrs=0.027 nrd=0.027 m=(36)*(1) par1=(36)*(1) \
+        pd=2.096e-05 nrs=0.027 nrd=0.027 m=(24)*(1) par1=(24)*(1) \
         xf_subext=0
 M2 (net1 net2 0 0) nel w=10u l=2u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
         pd=2.096e-05 nrs=0.027 nrd=0.027 m=(4)*(1) par1=(4)*(1) \

@@ -5,38 +5,39 @@ Copyright (C) 1989-2025 Cadence Design Systems, Inc. All rights reserved worldwi
 
 Includes RSA BSAFE(R) Cryptographic or Security Protocol Software from RSA Security, Inc.
 
-User: saul   Host: ees_research_saul   HostID: 11AC0300   PID: 223243
-Memory  available: 453.9106 GB  physical: 540.9165 GB
+User: saul   Host: ees_research_saul   HostID: 11AC0300   PID: 353512
+Memory  available: 459.9259 GB  physical: 540.9165 GB
 Linux   : Rocky Linux release 8.10 (Green Obsidian)
 CPU Type: Intel(R) Xeon(R) CPU E5-2690 v3 @ 2.60GHz
         Socket: Processors [Frequency] (Hyperthreaded Processor)
-        0:       0 [1200.0] ( 24 ),  1 [1200.0] ( 25 ),  2 [2400.0] ( 26 )
+        0:       0 [1200.0] ( 24 ),  1 [1356.1] ( 25 ),  2 [1200.0] ( 26 )
                  3 [1200.0] ( 27 ),  4 [1200.0] ( 28 ),  5 [1200.0] ( 29 )
-                 6 [1200.0] ( 30 ),  7 [1200.0] ( 31 ),  8 [1200.0] ( 32 )
-                 9 [1200.0] ( 33 ), 10 [1200.0] ( 34 ), 11 [3377.0] ( 35 )
+                 6 [1200.0] ( 30 ),  7 [1200.0] ( 31 ),  8 [1951.7] ( 32 )
+                 9 [1200.0] ( 33 ), 10 [1200.0] ( 34 ), 11 [1200.0] ( 35 )
         1:      12 [1200.0] ( 36 ), 13 [1200.0] ( 37 ), 14 [1200.0] ( 38 )
                 15 [1200.0] ( 39 ), 16 [1200.0] ( 40 ), 17 [1200.0] ( 41 )
-                18 [2600.1] ( 42 ), 19 [2500.0] ( 43 ), 20 [1200.0] ( 44 )
-                21 [1200.0] ( 45 ), 22 [1200.0] ( 46 ), 23 [1200.0] ( 47 )
+                18 [1200.0] ( 42 ), 19 [2500.0] ( 43 ), 20 [1200.0] ( 44 )
+                21 [3500.0] ( 45 ), 22 [1200.0] ( 46 ), 23 [1200.0] ( 47 )
         
-System load averages (1min, 5min, 15min) : 6.7 %, 7.7 %, 12.4 %
+System load averages (1min, 5min, 15min) : 3.5 %, 3.0 %, 2.8 %
 Hyperthreading is enabled
 HPC is enabled
 
 
-Simulating `input.scs' on ees_research_saul at 12:18:38 PM, Thur Nov 12, 2026 (process id: 223243).
+Simulating `input.scs' on ees_research_saul at 6:25:07 AM, Mon Dec 7, 2026 (process id: 353512).
 Current working directory: /home/saul/projects/FIL3601/Sim/SELF_CMOS/spectre/schematic/netlist
 Command line:
     /opt/tools/cadence/installs/SPECTRE241/tools/bin/spectre -64  \
-        input.scs +escchars +log ../psf/spectre.out -format psfxl -raw  \
-        ../psf +aps +mt +lqtimeout 900 -maxw 5 -maxn 5 -env ade  \
-        +adespetkn=adespe
+        input.scs +escchars +log ../psf/spectre.out +inter=mpsc  \
+        +mpssession=spectre2_352400_3 -format psfxl -raw ../psf +aps  \
+        +mt +lqtimeout 900 -maxw 5 -maxn 5 -env ade +adespetkn=adespe
+spectre pid = 353512
 
 Licensing Information:
-[12:18:38.188857] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
+[06:25:07.188833] Configured Lic search path (24.01-s002): 3000@lic08.ug.kth.se
 
 Licensing Information:
-[12:18:38.456994] Periodic Lic check successful
+[06:25:07.027907] Periodic Lic check successful
 
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libinfineon_sh.so ...
 Loading /opt/tools/cadence/installs/SPECTRE241/tools.lnx86/cmi/lib/64bit/5.0/libphilips_I_sh.so ...
@@ -398,22 +399,22 @@ Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mode
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/rmtpl.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/pfuse.scs
 Reading file:  /opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/models/res/s_res.scs
-Time for NDB Parsing: CPU = 392.857 ms, elapsed = 616.683 ms.
-Time accumulated: CPU = 526.991 ms, elapsed = 616.685 ms.
-Peak resident memory used = 178 Mbytes.
+Time for NDB Parsing: CPU = 351.451 ms, elapsed = 611.932 ms.
+Time accumulated: CPU = 515.709 ms, elapsed = 611.935 ms.
+Peak resident memory used = 175 Mbytes.
 
-Time for Elaboration: CPU = 26.46 ms, elapsed = 27.3969 ms.
-Time accumulated: CPU = 553.589 ms, elapsed = 644.244 ms.
-Peak resident memory used = 189 Mbytes.
+Time for Elaboration: CPU = 26.367 ms, elapsed = 27.5109 ms.
+Time accumulated: CPU = 542.185 ms, elapsed = 639.556 ms.
+Peak resident memory used = 186 Mbytes.
 
 
 Notice from spectre during hierarchy flattening.
     The value 'psf' specified for the 'checklimitdest' option will no longer be supported in future releases. Use 'spectre -h' to see other recommended values for the 'checklimitdest' option.
 
 
-Time for EDB Visiting: CPU = 804 us, elapsed = 804.186 us.
-Time accumulated: CPU = 554.508 ms, elapsed = 645.162 ms.
-Peak resident memory used = 190 Mbytes.
+Time for EDB Visiting: CPU = 827 us, elapsed = 828.028 us.
+Time accumulated: CPU = 543.121 ms, elapsed = 640.492 ms.
+Peak resident memory used = 187 Mbytes.
 
 
 Notice from spectre during initial setup.
@@ -466,15 +467,16 @@ Output statements:
 Notice from spectre during initial setup.
     APS enabled.
 
-Time for parsing: CPU = 2.07 ms, elapsed = 2.69699 ms.
-Time accumulated: CPU = 556.665 ms, elapsed = 647.946 ms.
-Peak resident memory used = 193 Mbytes.
+Time for parsing: CPU = 2.031 ms, elapsed = 2.94614 ms.
+Time accumulated: CPU = 545.244 ms, elapsed = 643.53 ms.
+Peak resident memory used = 190 Mbytes.
 
 ~~~~~~~~~~~~~~~~~~~~~~
 Pre-Simulation Summary
 ~~~~~~~~~~~~~~~~~~~~~~
    -   (APS) Multi-threading. The recommended number of threads is 1, consider adding +mt=1 on command line.
 ~~~~~~~~~~~~~~~~~~~~~~
+Entering remote command mode using MPSC service (spectre, ipi, v0.0, spectre2_352400_3, ).
 
 ******************
 DC Analysis `dcOp'
@@ -493,12 +495,12 @@ Important parameter values:
 
 Maximum value achieved for any signal of each quantity: 
 V: V(net3) = 1.8 V
-I: I(V2:p) = 100.8e-24 A
-Convergence achieved in 11 iterations.
-DC simulation time: CPU = 2.31 ms, elapsed = 3.42107 ms.
-Total time required for dc analysis `dcOp': CPU = 2.373 ms, elapsed = 3.47686 ms, util. = 68.3%.
-Time accumulated: CPU = 575.095 ms, elapsed = 668.055 ms.
-Peak resident memory used = 197 Mbytes.
+I: I(V2:p) = 3.43e-21 A
+Convergence achieved in 8 iterations.
+DC simulation time: CPU = 3.855 ms, elapsed = 6.71792 ms.
+Total time required for dc analysis `dcOp': CPU = 3.96 ms, elapsed = 6.81114 ms, util. = 58.1%.
+Time accumulated: CPU = 576.574 ms, elapsed = 882.283 ms.
+Peak resident memory used = 193 Mbytes.
 
 dcOpInfo: writing operating point information to rawfile.
 
@@ -521,16 +523,30 @@ Opening the PSFASCII file ../psf/primitives.info.primitives ...
 subckts: writing subcircuits to rawfile.
 
 Opening the PSFASCII file ../psf/subckts.info.subckts ...
+
+Spectre received SIGTERM sent from PID: 353509 with UID: 1000.
+Process hierarchy of PID 353509 :
+    PID        COMMAND
+    353509     /opt/tools/cadence/installs/IC618/tools/bin/64bit/cdsServIpc -c 54537 -n 13 -r 0 -x cd /home/saul/projects/FIL3601/Sim/SELF_CMOS/spectre/schematic/netlist ; ./runSimulation 
+    352400     /opt/tools/cadence/installs/IC618/tools/dfII/bin/64bit/virtuoso 
+    352359     zsh 
+    148038     /usr/libexec/gnome-terminal-server 
+About to end simulation, please wait for a moment...
 Licensing Information:
 Lic Summary:
-[12:18:38.467266] Cdslmd servers:3000@lic08.ug.kth.se
-[12:18:38.991586] Feature usage summary:
-[12:18:38.991587] Virtuoso_Multi_mode_Simulation
+[07:53:34.217771] Cdslmd servers:3000@lic08.ug.kth.se
+[07:53:34.217849] Feature usage summary:
+[07:53:34.217851] Virtuoso_Multi_mode_Simulation
 
 
-Aggregate audit (12:18:38 PM, Thur Nov 12, 2026):
-Time used: CPU = 598 ms, elapsed = 698 ms, util. = 85.6%.
-Time spent in licensing: elapsed = 55.9 ms, percentage of total = 8.01%.
-Peak memory used = 199 Mbytes.
-Simulation started at: 12:18:38 PM, Thur Nov 12, 2026, ended at: 12:18:38 PM, Thur Nov 12, 2026, with elapsed time (wall clock): 698 ms.
-spectre completes with 0 errors, 0 warnings, and 4 notices.
+Error found by spectre.
+    ERROR (SPECTRE-25): The simulation is stopped either by the user or the farm.
+
+
+Aggregate audit (7:53:34 AM, Mon Dec 7, 2026):
+Time used: CPU = 830 ms, elapsed = 5.31 ks (1h 28m 27s), util. = 15.6e-03%.
+Time spent in licensing: elapsed = 49.5 ms.
+Peak memory used = 196 Mbytes.
+Simulation started at: 6:25:07 AM, Mon Dec 7, 2026, ended at: 7:53:34 AM, Mon Dec 7, 2026, with elapsed time (wall clock): 5.31 ks (1h 28m 27s).
+spectre completes with 1 error, 0 warnings, and 4 notices.
+spectre terminated prematurely due to fatal error.

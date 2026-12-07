@@ -1,0 +1,106 @@
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (0 1) on testbench [ Asymptotic ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IN = "1"
+\o Setting var IT = "0"
+\o Setting var VIN = "0"
+\o Setting var cdb1 = "50.76f"
+\o Setting var cdb2 = "9.65f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "70.30f"
+\o Setting var cds2 = "0.02f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "55.87f"
+\o Setting var cgb2 = "3.61f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "13.20f"
+\o Setting var cgd2 = "3.2f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "147.43f"
+\o Setting var cgs2 = "26.9f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "0.372m"
+\o Setting var gm1 = "1000"
+\o Setting var gm2 = "0.227m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "11287909"
+\o Setting var rds2 = "452599"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/DAY8/trans_small_signal/adexl/results/data/Interactive.56/1/Asymptotic/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/DAY8/trans_small_signal/adexl/results/data/Interactive.56/1/Asymptotic
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (0 1)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Initializing the control file using cp:
+\o     cp /opt/tools/cadence/installs/IC618/tools.lnx86/dfII/etc/si/control.spectre /home/saul/projects/FIL3601/Sim/DAY8/trans_small_signal/adexl/results/data/Interactive.56/1/Asymptotic/netlist/control
+\o Copying Spectre source file 'spectre.inp'
+\o Copying Spectre command file 'spectre.sim'
+\o Begin Incremental Netlisting Nov 20 12:58:11 2026
+\o End netlisting Nov 20 12:58:11 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   14
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ Asymptotic ] for Point ID
+\o           (0 1).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/DAY8/trans_small_signal/adexl/results/data/Interactive.56/1/Asymptotic/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\e *Error* 
+\e  Error in locating poles-zeros. Ensure that poles and zeros exist in this simualtion data.
+\e 
+\o ERROR (ADE-2709): Evaluation of output 'Zeros' returned 'nil' for point:'1' test:'Asymptotic'
+\o 	Expression:'pzFrequencyAndRealFilter(getData("zeros" ?result "pz"))'.
+\o Ensure that the definition of output is correct.
+\o 
+\o 
+\o *Info*    Run complete for Point ID (0 1) on testbench [ Asymptotic ].
+\o 
+\o 
+\o 
+\o 
+\o 

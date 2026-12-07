@@ -1,0 +1,18 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "s2_bias_1"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/EX1/s2_bias_1/adexl/results/data/Interactive.8/1/EX1:s2_bias_1:1/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "EX1/s2_bias_1/schematic" "s2_bias_1" )
+ )
+( "s2_bias_1" "ihnl/cds0/map" )
+ )

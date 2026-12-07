@@ -6,11 +6,11 @@
 LockStakeVersion               1.1
 LoginName                      saul
 HostName                       ees_research_saul
-ProcessIdentifier              155722
-ProcessCreationTime_UTC        1794462492
-ProcessCreationTime_Readable   Thu Nov 12 05:48:12 2026 UTC
+ProcessIdentifier              308690
+ProcessCreationTime_UTC        1795551730
+ProcessCreationTime_Readable   Tue Nov 24 20:22:10 2026 UTC
 AppIdentifier                  /opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso
 OSType                         lnx86
 ReasonForPlacingEditLock       Set lock by hiiLockFile
 FilePathUsedToEditLock         /home/saul/projects/FIL3601/logs_saul/logs2/Job7.log1
-TimeEditLocked                 Thu Nov 12 05:48:13 2026 UTC
+TimeEditLocked                 Tue Nov 24 20:22:11 2026 UTC

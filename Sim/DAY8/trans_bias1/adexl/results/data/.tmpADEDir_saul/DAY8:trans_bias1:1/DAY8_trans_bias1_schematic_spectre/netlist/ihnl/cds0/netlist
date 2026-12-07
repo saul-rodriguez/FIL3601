@@ -1,0 +1,15 @@
+
+// Library name: DAY8
+// Cell name: trans_bias1
+// View name: schematic
+M0 (net2 net1 0 0) nel w=5u l=1u as=1.6125e-12 ad=1.35e-12 ps=6.895e-06 \
+        pd=5.54e-06 nrs=0.054 nrd=0.054 m=(1)*(8) par1=(1)*(8) xf_subext=0
+R1 (0 net3) resistor r=100K
+R0 (net3 VOUT) resistor r=100K
+C0 (net3 VOUT) capacitor c=25f
+C3 (VOUT 0) capacitor c=100f
+V3 (VDD 0) vsource dc=1.8 type=dc
+V1 (net2 VOUT) vsource dc=900.0m type=dc
+V0 (net1 net3) vsource dc=436.8m type=dc
+I0 (0 net2) isource dc=20u type=dc
+I1 (0 net3) isource dc=IN mag=1 type=sine

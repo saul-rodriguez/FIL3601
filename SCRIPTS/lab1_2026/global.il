@@ -1,18 +1,18 @@
 /* Global definitions */
 
 ; ** NMOS1 **
-VDS1 = 0.5
-IDS1 = 1u
-L1 = 0.18u
-WF1 = 1u
-NF1 = 1
+VDS1 = 0.6
+IDS1 = 2m
+L1 = 0.25u
+WF1 = 10u
+NF1 = 20
 
 ; ** PMOS1 **
-VDS4 = 0.9
-IDS4 = 10u
+VDS4 = 0.6
+IDS4 = 0.5m
 L4 = 0.25u
-WF4 = 8u
-NF4 = 10
+WF4 = 10u
+NF4 = 20
 
 
 

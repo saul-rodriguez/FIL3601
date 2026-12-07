@@ -1,6 +1,6 @@
-// Point Netlist Generated on: Nov 17 13:58:34 2025
+// Point Netlist Generated on: Nov 16 10:57:03 2026
 // Generated for: spectre
-// Design Netlist Generated on: Nov 17 13:58:33 2025
+// Design Netlist Generated on: Nov 16 10:57:03 2026
 // Design library name: DAY6
 // Design cell name: ex1
 // Design view name: schematic
@@ -46,7 +46,7 @@ M3 (net3 net3 net4 net4) pel w=10u l=180.0n as=4.8e-12 ad=4.8e-12 \
 R2 (net5 net6) resistor r=2k
 V1 (net11 0) vsource dc=900m type=dc
 V0 (net4 0) vsource dc=1.8 type=dc
-I4 (net4 net2) isource dc=20u type=dc
+I4 (net4 net2) isource dc=10u type=dc
 V2 (VIN net9) vsource mag=1 type=sine ampl=VIN freq=FREQ
 C3 (net6 VOUT) capacitor c=2p
 C1 (VOUT 0) capacitor c=10p

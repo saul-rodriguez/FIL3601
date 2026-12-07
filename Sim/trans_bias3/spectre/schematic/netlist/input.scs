@@ -1,0 +1,49 @@
+// Generated for: spectre
+// Generated on: Nov 20 13:22:52 2026
+// Design library name: DAY8
+// Design cell name: trans_bias3
+// Design view name: schematic
+simulator lang=spectre
+global 0
+parameters IN=0
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/config.scs" section=default
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/param.scs" section=3s
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/bip.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/cap.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/dio.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/mos.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/photo.scs" section=tm
+include "/opt/pdk/xfab/XKIT/xh018/cadence/v10_0/spectre/v10_0_2/lpmos/res.scs" section=tm
+
+// Library name: DAY8
+// Cell name: trans_bias3
+// View name: schematic
+M0 (VOUT net3 0 0) nel w=5u l=1u as=1.6125e-12 ad=1.35e-12 ps=6.895e-06 \
+        pd=5.54e-06 nrs=0.054 nrd=0.054 m=(1)*(8) par1=(1)*(8) xf_subext=0
+R1 (0 net1) resistor r=100K
+R0 (net3 VOUT) resistor r=100K
+C0 (net3 VOUT) capacitor c=25f
+C1 (net1 net3) capacitor c=1n
+C3 (VOUT 0) capacitor c=100f
+V3 (VDD 0) vsource dc=1.8 type=dc
+I2 (VDD VOUT) isource dc=20u type=dc
+I1 (0 net1) isource dc=IN mag=1 type=sine
+simulatorOptions options psfversion="1.4.0" reltol=1e-3 vabstol=1e-6 \
+    iabstol=1e-12 temp=27 tnom=27 scalem=1.0 scale=1.0 gmin=1e-12 rforce=1 \
+    maxnotes=5 maxwarns=5 digits=5 cols=80 pivrel=1e-3 \
+    sensfile="../psf/sens.output" checklimitdest=psf 
+dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
+dcOpInfo info what=oppoint where=rawfile
+dc dc param=IN start=-10u stop=10u step=0.1u oppoint=rawfile maxiters=150 \
+    maxsteps=10000 annotate=status
+noise ( VOUT ) noise start=0.01 stop=200M dec=20 iprobe=I1 annotate=status 
+ac ac start=0.01 stop=100M dec=20 annotate=status 
+pz ( VOUT ) pz iprobe=I1 freq=1 
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+save VOUT 
+saveOptions options save=allpub
