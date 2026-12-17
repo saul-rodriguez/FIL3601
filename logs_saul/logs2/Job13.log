@@ -6,17 +6,17 @@
 
 *Info*    Configuring the session ...
 
-	Library      = DAY6
-	Cell         = ex1
+	Library      = EX1
+	Cell         = current_amplifier_final_tb
 	View         = schematic
 	Simulator    = spectre
 	State Path   = $AXL_SETUPDB_DIR/test_states
-	State Name   = 3M_DAY6:ex1:1:1_state_Interactive.71
-	Results DB   = /home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.71.rdb
-	Results Dir  = /home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.71/1/3M
-	Results Loc  = /home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data
+	State Name   = INTERMODULATION_none_Interactive.105
+	Results DB   = /home/saul/projects/FIL3601/EX1/current_amplifier_final_tb/adexl/results/data/Interactive.105.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/EX1/current_amplifier_final_tb/adexl/results/data/Interactive.105/1/INTERMODULATION
+	Results Loc  = /home/saul/projects/FIL3601/Sim/EX1/current_amplifier_final_tb/adexl/results/data
 	Project Dir  = /home/saul/projects/FIL3601/Sim
-	Setup DB loc = /home/saul/projects/FIL3601/DAY6/ex1/adexl
+	Setup DB loc = /home/saul/projects/FIL3601/EX1/current_amplifier_final_tb/adexl
 	File Encoding = 0
 
 
@@ -28,43 +28,59 @@
 
 
 
-*Info*    Run start for Point ID (3 1) on testbench [ 3M ].
+*Info*    Run start for Point ID (0 1) on testbench [ INTERMODULATION
+          ].
 
 Resetting statistical vars
 
 *Info*    Setting parameter values ...
 
-Setting var FREQ = "1.5M"
-Setting var VIN = "500m"
-Setting var VPULSE = "0"
+Setting var AMP1 = "2u"
+Setting var AMP2 = "2u"
+Setting var BIAS_PULSE = "0"
+Setting var FREQ1 = "40M"
+Setting var FREQ2 = "50M"
+Setting var IN = "1"
+Setting var IN_DC = "0"
+Setting var IN_PULSE = "0"
+Setting var VDD = "1.8"
+Setting var VDD_PULSE = "0"
 Setting var temperature = "27"
 Setting temp(T) = 27
 
 *Info*    Netlist Directory =
-          /home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.71/1/3M/netlist
+          /home/saul/projects/FIL3601/Sim/EX1/current_amplifier_final_tb/adexl/results/data/Interactive.105/1/INTERMODULATION/netlist
 
 
 *Info*    Data Directory    =
-          /home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.71/1/3M
+          /home/saul/projects/FIL3601/Sim/EX1/current_amplifier_final_tb/adexl/results/data/Interactive.105/1/INTERMODULATION
 
 
-*Info*    Creating Netlist for Point ID (3 1)
+*Info*    Creating Netlist for Point ID (0 1)
 
 generate netlist...
 function ansCdlCompPrim redefined
 function ansCdlCompPrim redefined
-Begin Incremental Netlisting Nov 16 06:47:06 2026
-End netlisting Nov 16 06:47:06 2026
+Initializing the control file using cp:
+    cp /opt/tools/cadence/installs/IC618/tools.lnx86/dfII/etc/si/control.spectre /home/saul/projects/FIL3601/Sim/EX1/current_amplifier_final_tb/adexl/results/data/Interactive.105/1/INTERMODULATION/netlist/control
+Copying Spectre source file 'spectre.inp'
+Copying Spectre command file 'spectre.sim'
+Begin Incremental Netlisting Dec  9 10:37:16 2026
+End netlisting Dec  9 10:37:16 2026
 
-	The netlist is up to date.
-	Time taken to compare the design with netlist:   0.0s
+Netlisting Statistics:
+	Number of components:   45
+
+	Elapsed time:          0.0s
+Errors: 0	Warnings: 0
       ...successful.
 compose simulator input file...
       ...successful.
 
-*Info*    Running simulation on testbench [ 3M ] for Point ID (3 1).
+*Info*    Running simulation on testbench [ INTERMODULATION ] for
+          Point ID (0 1).
 
-Delete psf data in /home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.71/1/3M/psf.
+Delete psf data in /home/saul/projects/FIL3601/Sim/EX1/current_amplifier_final_tb/adexl/results/data/Interactive.105/1/INTERMODULATION/psf.
 compose simulator input file...
       ...successful.
 start simulator if needed...
@@ -79,7 +95,8 @@ reading simulation data...
 *Info*    Client has finished evaluating ... 
 
 
-*Info*    Run complete for Point ID (3 1) on testbench [ 3M ].
+*Info*    Run complete for Point ID (0 1) on testbench [
+          INTERMODULATION ].
 
 
 

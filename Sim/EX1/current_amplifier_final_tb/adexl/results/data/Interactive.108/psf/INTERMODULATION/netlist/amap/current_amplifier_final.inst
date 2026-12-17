@@ -1,0 +1,13 @@
+HEADER
+"PSFversion" "1.00"
+"C11n C8n C12n C10n C9n" "PRIMLIB_mosvc_spectre"
+"IPRB0n" "analogLib_iprobe_spectre"
+"M9n M16n M1n M5n M17n M6n M4n M0n" "PRIMLIB_nel_spectre"
+"M22n M23n M12n M13n M18n M3n M19n M10n M2n M20n M8n M15n M14n M11n M7n" "PRIMLIB_pel_spectre"
+"C1n" "PRIMLIB_cmm5t_spectre"
+"R1n R5n R2n" "PRIMLIB_rpp1k1_3_spectre"
+"BIASv" ":1v"
+"INv" ":2v"
+"OUTv" ":3v"
+"VDv" ":4v"
+"VSv" ":5v"

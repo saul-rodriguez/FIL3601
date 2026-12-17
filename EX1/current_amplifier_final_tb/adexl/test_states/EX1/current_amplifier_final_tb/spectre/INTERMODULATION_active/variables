@@ -25,7 +25,7 @@ tmp3 = make_sevVariableStruct()
 tmp3 = (ncons nil)
 )
 tmp3->name = "AMP2"
-tmp3->expression = "2u"
+tmp3->expression = "0"
 tmp3->index = 3
 (unless tmp4
 tmp4 = make_sevVariableStruct()
@@ -34,7 +34,7 @@ tmp4 = make_sevVariableStruct()
 tmp4 = (ncons nil)
 )
 tmp4->name = "FREQ1"
-tmp4->expression = "40M"
+tmp4->expression = "10M"
 tmp4->index = 4
 (unless tmp5
 tmp5 = make_sevVariableStruct()

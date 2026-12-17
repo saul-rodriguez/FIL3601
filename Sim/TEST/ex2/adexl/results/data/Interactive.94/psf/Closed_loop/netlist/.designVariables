@@ -1,0 +1,5 @@
+parameters temperature=27 gm=4.7m IT=0 VIN=1 gm3=0.319m rds3=13.043M \
+    cgb3=84.34f cgs3=372.5f cgd3=13.22f cdb3=79.52f cds3=184.79f cdb2=420f \
+    cds2=0.48f cgb2=128f cgd2=179f cgs2=781f gm2=25.9m rds2=1439 cdb4=66f \
+    cds4=0.77f cgb4=178f cgd4=25.65f cgs4=317f gm4=97u rds4=2.355M \
+    cdb1=103f cds1=126f cgb1=45f cgd1=26.5f cgs1=274f gm1=0.122m rds1=98228

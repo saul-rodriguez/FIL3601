@@ -1,0 +1,74 @@
+    C11 (VC VS VS) mosvc w=20u l=20u m=(4)*(1) par1=(4)*(1) xf_subext=0
+    C8 (net19 VS VS) mosvc w=20u l=20u m=(1)*(1) par1=(1)*(1) xf_subext=0
+    C12 (BIAS VS VS) mosvc w=20u l=20u m=(1)*(1) par1=(1)*(1) xf_subext=0
+    C10 (VD VA VS) mosvc w=20u l=20u m=(4)*(1) par1=(4)*(1) xf_subext=0
+    C9 (VD VB VS) mosvc w=20u l=20u m=(2)*(1) par1=(2)*(1) xf_subext=0
+    IPRB0 (net6 OUT) iprobe
+    M9 (VB BIAS VS VS) nel w=10u l=2u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
+        pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) par1=(1)*(1) \
+        xf_subext=0
+    M16 (net20 net20 VS VS) nel w=10u l=230.0n as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M1 (net18 net19 net16 VS) nel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20) xf_subext=0
+    M5 (VE BIAS VS VS) nel w=10u l=2u as=3e-12 ad=3e-12 ps=1.20286e-05 \
+        pd=1.20286e-05 nrs=0.027 nrd=0.027 m=(1)*(7) par1=(1)*(7) \
+        xf_subext=0
+    M17 (net19 net19 net20 VS) nel w=10u l=230.0n as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) \
+        par1=(1)*(1) xf_subext=0
+    M6 (net17 BIAS VS VS) nel w=10u l=2u as=4.8e-12 ad=4.8e-12 \
+        ps=2.096e-05 pd=2.096e-05 nrs=0.027 nrd=0.027 m=(10)*(1) \
+        par1=(10)*(1) xf_subext=0
+    M4 (BIAS BIAS VS VS) nel w=10u l=2u as=4.8e-12 ad=4.8e-12 ps=2.096e-05 \
+        pd=2.096e-05 nrs=0.027 nrd=0.027 m=(1)*(1) par1=(1)*(1) \
+        xf_subext=0
+    M0 (net16 IN VS VS) nel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20) xf_subext=0
+    M22 (VS VS VC VC) pel w=5u l=250.0n as=2.4e-12 ad=2.4e-12 ps=1.096e-05 \
+        pd=1.096e-05 nrs=0.054 nrd=0.054 m=(1)*(1) par1=(1)*(1)
+    M23 (VC VB net3 net3) pel w=5u l=1u as=2.4e-12 ad=2.4e-12 ps=1.096e-05 \
+        pd=1.096e-05 nrs=0.054 nrd=0.054 m=(4)*(1) par1=(4)*(1)
+    M12 (net17 VB net7 net7) pel w=5u l=1u as=1.56e-12 ad=1.35e-12 \
+        ps=6.624e-06 pd=5.54e-06 nrs=0.054 nrd=0.054 m=(1)*(10) \
+        par1=(1)*(10)
+    M13 (net18 VB net14 net14) pel w=5u l=1u as=1.371e-12 ad=1.35e-12 \
+        ps=5.6484e-06 pd=5.54e-06 nrs=0.054 nrd=0.054 m=(1)*(100) \
+        par1=(1)*(100)
+    M18 (net25 VA VD VD) pel w=5u l=1u as=2.4e-12 ad=2.4e-12 ps=1.096e-05 \
+        pd=1.096e-05 nrs=0.054 nrd=0.054 m=(1)*(1) par1=(1)*(1)
+    M3 (VE VC net1 net1) pel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20)
+    M19 (net19 VB net25 net25) pel w=5u l=1u as=2.4e-12 ad=2.4e-12 \
+        ps=1.096e-05 pd=1.096e-05 nrs=0.054 nrd=0.054 m=(1)*(1) \
+        par1=(1)*(1)
+    M10 (net12 net12 VD VD) pel w=5u l=200n as=2.4e-12 ad=2.4e-12 \
+        ps=1.096e-05 pd=1.096e-05 nrs=0.054 nrd=0.054 m=(1)*(1) \
+        par1=(1)*(1)
+    M2 (net6 net18 net1 net1) pel w=10u l=250.0n as=2.91e-12 ad=2.7e-12 \
+        ps=1.1582e-05 pd=1.054e-05 nrs=0.027 nrd=0.027 m=(1)*(20) \
+        par1=(1)*(20)
+    M20 (net3 VA VD VD) pel w=5u l=1u as=2.4e-12 ad=2.4e-12 ps=1.096e-05 \
+        pd=1.096e-05 nrs=0.054 nrd=0.054 m=(4)*(1) par1=(4)*(1)
+    M8 (net14 VA VD VD) pel w=5u l=1u as=2.4e-12 ad=2.4e-12 ps=1.096e-05 \
+        pd=1.096e-05 nrs=0.054 nrd=0.054 m=(100)*(1) par1=(100)*(1)
+    M15 (net1 VB net8 net8) pel w=5u l=750.0n as=1.35808e-12 ad=1.35e-12 \
+        ps=5.58169e-06 pd=5.54e-06 nrs=0.054 nrd=0.054 m=(1)*(260) \
+        par1=(1)*(260)
+    M14 (net8 VA VD VD) pel w=5u l=1u as=2.4e-12 ad=2.4e-12 ps=1.096e-05 \
+        pd=1.096e-05 nrs=0.054 nrd=0.054 m=(260)*(1) par1=(260)*(1)
+    M11 (VB VB net12 net12) pel w=5u l=400n as=2.4e-12 ad=2.4e-12 \
+        ps=1.096e-05 pd=1.096e-05 nrs=0.054 nrd=0.054 m=(1)*(1) \
+        par1=(1)*(1)
+    M7 (net7 net17 VD VD) pel w=5u l=1u as=2.4e-12 ad=2.4e-12 ps=1.096e-05 \
+        pd=1.096e-05 nrs=0.054 nrd=0.054 m=(10)*(1) par1=(10)*(1)
+    C1 (IN VE) cmm5t area=5.25e-11 perimeter=29.0u m=1 par1=1
+    R1 (VS VE VS) rpp1k1_3 l=10.3u w=2u m=13 par1=13
+    R5 (IN VE VS) rpp1k1_3 l=203.06u w=2u m=1 par1=1
+    R2 (net17 VA VS) rpp1k1_3 l=100.005u w=2u m=1 par1=1
+ends current_amplifier_final
+// End of subcircuit definition.

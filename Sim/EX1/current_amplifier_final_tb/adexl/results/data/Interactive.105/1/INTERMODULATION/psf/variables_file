@@ -1,0 +1,21 @@
+HEADER
+"PSFversion" "1.00"
+"Time Stamp" "Dec  9 10:37:17 2026"
+TYPE
+"variable" STRUCT(
+"value" FLOAT DOUBLE
+) PROP( "key" "element" )
+VALUE
+"VDD_PULSE" "variable" ( 0 ) PROP( )
+"VDD" "variable" ( 1.8 ) PROP( )
+"IN_PULSE" "variable" ( 0 ) PROP( )
+"IN_DC" "variable" ( 0 ) PROP( )
+"IN" "variable" ( 1 ) PROP( )
+"FREQ2" "variable" ( 50e6 ) PROP( )
+"FREQ1" "variable" ( 40e6 ) PROP( )
+"AMP2" "variable" ( 2e-6 ) PROP( )
+"AMP1" "variable" ( 2e-6 ) PROP( )
+"BIAS_PULSE" "variable" ( 0 ) PROP( )
+"temperature" "variable" ( 27 ) PROP( )
+"temp" "variable" ( 27 ) PROP( )
+END

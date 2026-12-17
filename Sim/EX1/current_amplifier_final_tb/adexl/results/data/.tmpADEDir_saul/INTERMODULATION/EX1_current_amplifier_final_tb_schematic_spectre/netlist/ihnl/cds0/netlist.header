@@ -1,0 +1,5 @@
+
+// Library name: EX1
+// Cell name: current_amplifier_final
+// View name: schematic
+subckt current_amplifier_final BIAS IN OUT VD VS

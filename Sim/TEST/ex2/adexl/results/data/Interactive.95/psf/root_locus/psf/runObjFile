@@ -1,0 +1,37 @@
+HEADER
+"PSFversion" "1.00"
+"Run Generator" "drlRun rev. 1.0"
+"Run Time Stamp" "Dec  9 08:59:16 2026"
+"date" "Dec  9 08:59:16 2026"
+"simulator" "spectre"
+"netlistDir" "../netlist"
+"axlParamFlag" "true"
+ "externalSweepVariableCount" 1
+TYPE
+"runObject" STRUCT(
+"logName" ARRAY( * ) STRING *
+"parent" STRING *
+"sweepVariable" ARRAY( * ) STRING *
+) PROP( "key" "runObject" )
+VALUE
+"Root" "runObject" (
+("")
+""
+("gm")
+)
+"gm=0.0047" "runObject" (
+(
+"../../../1/root_locus/psf/logFile"
+"../../../1/root_locus/psf/artistLogFile"
+)
+"Root"
+()
+) PROP(
+"#maeCorner" "nom"
+ "#pointID" 1
+"netlistDir" "../../../1/root_locus/netlist"
+"dataDir" "../../../1/root_locus"
+ "gm" 4.700000e-03
+)
+
+END

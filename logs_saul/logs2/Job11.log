@@ -6,17 +6,17 @@
 
 *Info*    Configuring the session ...
 
-	Library      = DAY6
-	Cell         = ex1
+	Library      = TEST
+	Cell         = ex2
 	View         = schematic
 	Simulator    = spectre
 	State Path   = $AXL_SETUPDB_DIR/test_states
-	State Name   = 3M_DAY6:ex1:1:1_state_Interactive.70
-	Results DB   = /home/saul/projects/FIL3601/DAY6/ex1/adexl/results/data/Interactive.70.rdb
-	Results Dir  = /home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.70/1/3M
-	Results Loc  = /home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data
+	State Name   = Closed_loop_spectre_state1_Interactive.101
+	Results DB   = /home/saul/projects/FIL3601/TEST/ex2/adexl/results/data/Interactive.101.rdb
+	Results Dir  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.101/1/Closed_loop
+	Results Loc  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data
 	Project Dir  = /home/saul/projects/FIL3601/Sim
-	Setup DB loc = /home/saul/projects/FIL3601/DAY6/ex1/adexl
+	Setup DB loc = /home/saul/projects/FIL3601/TEST/ex2/adexl
 	File Encoding = 0
 
 
@@ -28,43 +28,75 @@
 
 
 
-*Info*    Run start for Point ID (2 1) on testbench [ 3M ].
+*Info*    Run start for Point ID (9 1) on testbench [ Closed_loop ].
 
 Resetting statistical vars
 
 *Info*    Setting parameter values ...
 
-Setting var FREQ = "3M"
-Setting var VIN = "500m"
-Setting var VPULSE = "0"
+Setting var IT = "0"
+Setting var VIN = "1"
+Setting var cdb1 = "103f"
+Setting var cdb2 = "420f"
+Setting var cdb3 = "79.52f"
+Setting var cdb4 = "66f"
+Setting var cds1 = "126f"
+Setting var cds2 = "0.48f"
+Setting var cds3 = "184.79f"
+Setting var cds4 = "0.77f"
+Setting var cgb1 = "45f"
+Setting var cgb2 = "128f"
+Setting var cgb3 = "84.34f"
+Setting var cgb4 = "178f"
+Setting var cgd1 = "26.5f"
+Setting var cgd2 = "179f"
+Setting var cgd3 = "13.22f"
+Setting var cgd4 = "25.65f"
+Setting var cgs1 = "274f"
+Setting var cgs2 = "781f"
+Setting var cgs3 = "372.5f"
+Setting var cgs4 = "317f"
+Setting var gm = "4.7m"
+Setting var gm1 = "4.7m"
+Setting var gm2 = "25.9m"
+Setting var gm3 = "0.319m"
+Setting var gm4 = "97u"
+Setting var rds1 = "98228"
+Setting var rds2 = "1439"
+Setting var rds3 = "13.043M"
+Setting var rds4 = "2.355M"
 Setting var temperature = "27"
 Setting temp(T) = 27
 
 *Info*    Netlist Directory =
-          /home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.70/1/3M/netlist
+          /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.101/1/Closed_loop/netlist
 
 
 *Info*    Data Directory    =
-          /home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.70/1/3M
+          /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.101/1/Closed_loop
 
 
-*Info*    Creating Netlist for Point ID (2 1)
+*Info*    Creating Netlist for Point ID (9 1)
 
 generate netlist...
 function ansCdlCompPrim redefined
 function ansCdlCompPrim redefined
-Begin Incremental Netlisting Nov 16 06:41:12 2026
-End netlisting Nov 16 06:41:12 2026
+Begin Incremental Netlisting Dec  9 09:05:13 2026
+End netlisting Dec  9 09:05:13 2026
 
-	The netlist is up to date.
-	Time taken to compare the design with netlist:   0.0s
+Netlisting Statistics:
+	Number of components:   19
+
+	Elapsed time:          0.0s
+Errors: 0	Warnings: 0
       ...successful.
 compose simulator input file...
       ...successful.
 
-*Info*    Running simulation on testbench [ 3M ] for Point ID (2 1).
+*Info*    Running simulation on testbench [ Closed_loop ] for Point
+          ID (9 1).
 
-Delete psf data in /home/saul/projects/FIL3601/Sim/DAY6/ex1/adexl/results/data/Interactive.70/1/3M/psf.
+Delete psf data in /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.101/1/Closed_loop/psf.
 compose simulator input file...
       ...successful.
 start simulator if needed...
@@ -79,7 +111,8 @@ reading simulation data...
 *Info*    Client has finished evaluating ... 
 
 
-*Info*    Run complete for Point ID (2 1) on testbench [ 3M ].
+*Info*    Run complete for Point ID (9 1) on testbench [ Closed_loop
+          ].
 
 
 

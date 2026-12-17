@@ -1,0 +1,15 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Wed Dec  9 10:39:10 2026 
+Best design point: 1
+Design specs: 
+	INTERMODULATION	corner	Nominal - 
+Design parameters: 
+	IN		1
+	IN_DC		0
+
+Interactive.108
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.108 completed. 
+Current time: Wed Dec  9 10:39:15 2026 

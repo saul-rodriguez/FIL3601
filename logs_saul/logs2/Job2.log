@@ -1,14 +1,14 @@
-\# Program start time:     UTC 2026.11.20 19:08:25.599
-\# Local time: UTC (UTC+00:00) 2026.11.20 19:08:25.599
+\# Program start time:     UTC 2026.12.09 08:58:58.887
+\# Local time: UTC (UTC+00:00) 2026.12.09 08:58:58.887
 \o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 09/03/2024 19:11 (sjfhw316) $
 \o Hierarchy:		/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/
 \o Sub version:		sub-version  IC6.1.8-64b.500.36  (64-bit addresses)
-\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuoso286735 -mpshost ees_research_saul -davinciService DaVinciService_286735_1795199517 -log /home/saul/projects/FIL3601/logs_saul/logs2/Job2.log -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.ees_research_saul_286735 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 2
+\# Command line:	/opt/tools/cadence/installs/IC618/tools.lnx86/dfII/bin/64bit/virtuoso -noautostart -mpssession virtuoso363486 -mpshost ees_research_saul -davinciService DaVinciService_363486_1796805784 -log /home/saul/projects/FIL3601/logs_saul/logs2/Job2.log -licenseLockFileName /home/saul/projects/FIL3601/.tmp_saul/.ees_research_saul_363486 -interactiveA -interactiveE -interactiveRTT -nostdin -nographE -axlChildIdFlag 2
 \# Host name (type):	ees_research_saul (x86_64)
 \# Operating system:	Linux 5.15.0-198-generic #208-Ubuntu SMP Fri Sep 4 10:22:38 UTC 2026
 \# Linux /etc/issue:	\S
 \# Linux /etc/issue:	Kernel \r on an \m
-\# X display name (WxH):	:7006 (1024x868)
+\# X display name (WxH):	:6496 (1024x868)
 \# Available geometry:			TL(0:0) BR(1023:867)
 \# X server:			The X.Org Foundation
 \# Depth of Visual (Root):	24 (24)
@@ -18,11 +18,11 @@
 \# 			current id 0x0, current max 0x1ffffa (2097146)
 \# Max data seg size:	     unlimited
 \# Max process size:	     unlimited
-\# Initial sbrk value:	        800 MB
-\# Available memory:	    426,679 MB
+\# Initial sbrk value:	        729 MB
+\# Available memory:	    408,320 MB
 \# System memory:	    524,050 MB
-\# Maximum memory size:	    523,370 MB
-\# Max mem available:	    426,799 MB
+\# Maximum memory size:	    523,441 MB
+\# Max mem available:	    408,439 MB
 \# Initial memory used:	        120 MB
 \#        process size:	      1,676 MB
 \# Thread usage limits (effective/default):	maxthreads 4294967295/4294967295 maxload 48.00/48.00
@@ -30,7 +30,7 @@
 \# Window Manager:	other
 \# User Name:		saul
 \o Working Directory:	ees_research_saul:/home/saul/projects/FIL3601
-\# Process Id:		290667
+\# Process Id:		368818
 \o 
 \o COPYRIGHT (C) 1992-2024  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
 \o           (C) 1992-2024  UNIX SYSTEMS Laboratories INC.,
@@ -64,23 +64,23 @@
 \o Loading socket.cxt 
 \o Loading par.cxt 
 \o Loading alvs.cxt 
-\# Memory report: using         231 MB, process size 1,795 MB at UTC 2026.11.20 19:08:27.024
 \o Loading caa.cxt 
 \o Loading amps.cxt 
 \o Loading adexlCore.cxt 
 \o Loading adexl.cxt 
+\# Memory report: using         250 MB, process size 1,930 MB at UTC 2026.12.09 08:59:01.114
 \o *Info*    Exporting services from client ... 
 \o 
 \o Loading adexlDM.cxt 
 \o Loading cpf.cxt 
 \o Loading cli.cxt 
 \o Loading lp.cxt 
-\o INFO (ELI-00302) Connecting to parent process (session=virtuoso286735, host=ees_research_saul). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
+\o INFO (ELI-00302) Connecting to parent process (session=virtuoso363486, host=ees_research_saul). Connection mode is ICRP. Total timeout is 180 seconds. Connection timeout is 90 seconds.
 \o INFO (ELI-00303) Step 1: Connecting to parent. Time spent is 0 seconds.
-\o INFO (ELI-00304) The registration of the child 290667 within 90 seconds is being processed...
+\o INFO (ELI-00304) The registration of the child 368818 within 90 seconds is being processed...
 \o INFO (ELI-00305) The result of registration is true. Time spent is 0 seconds.
 \o INFO (ELI-00308) The connection has ended. Result is true. Total time spent is 0 seconds.
-\# [19:08:25.512457] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
+\# [08:58:58.512529] Configured Lic search path (22.01-s002): 3000@lic08.ug.kth.se
 \o Loading .cdsinit for the XH018 X-Fab XKit.
 \o     LOAD xh018_1143 SPECIFIC CALL-BACK ROUTINES
 \o     LOAD ALL AVAILABLE P-CELL FUNCTIONS
@@ -102,13 +102,13 @@
 \o     GDSII OBJECT MAPPING FILE = "./.xkit/setup/xh018/cadence/PDK/TECH_XH018_1143/strmOutObjects.map"
 \o Use model setup from PDK...
 \o Loading spectrei.cxt 
-\# Memory report: using         342 MB, process size 2,029 MB at UTC 2026.11.20 19:08:29.060
 \o Loading devCheck.cxt 
 \o Loading relXpert.cxt 
 \o Loading vdsil.cxt 
 \o Loading hspiceD.cxt 
 \o Loading spectreinl.cxt 
 \o Loading UltraSim.cxt 
+\# Memory report: using         357 MB, process size 2,044 MB at UTC 2026.12.09 08:59:03.083
 \o Loading msgHandler.cxt 
 \o Loading AMSOSS.cxt 
 \o Loading AMS.cxt 
@@ -122,7 +122,7 @@
 \p > 
 \# Loading perfDiag...
 \# (PerfDiag): Set GDB path to environment variable 'gdbPath' (gdb).
-\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 290667' to open it when Virtuoso freezes.
+\# Performance Diagnostic tool is installed. You can access PerfDiag from CIW Tools or use the shell command 'cdsPerfDiag -p 368818' to open it when Virtuoso freezes.
 \# (PerfDiag): Use backtrace from GLIBC.
 \w *WARNING* _perfPstackCheck: Cannot find pstack/gstack. Please setup PATH environment variable to pstack/gstack executable.
 \o Loading vqp.cxt 
@@ -132,17 +132,17 @@
 \o *Info*    Configuring the session ...
 \o 
 \o Loading simui.cxt 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
+\o 	Library      = TEST
+\o 	Cell         = ex2
 \o 	View         = schematic
 \o 	Simulator    = spectre
 \o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = Af_none_Interactive.69
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.69.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.69/1/Af
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
+\o 	State Name   = Closed_loop_spectre_state1_Interactive.95
+\o 	Results DB   = /home/saul/projects/FIL3601/TEST/ex2/adexl/results/data/Interactive.95.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/Closed_loop
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data
 \o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
+\o 	Setup DB loc = /home/saul/projects/FIL3601/TEST/ex2/adexl
 \o 	File Encoding = 0
 \o 
 \o 
@@ -168,37 +168,52 @@
 \o 
 \o 
 \o 
-\o *Info*    Run start for Point ID (3 1) on testbench [ Af ].
+\o *Info*    Run start for Point ID (3 1) on testbench [ Closed_loop ].
 \o 
 \o Resetting statistical vars
 \o 
 \o *Info*    Setting parameter values ...
 \o 
-\o Setting var IS = "1"
 \o Setting var IT = "0"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm1 = "0.227m"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
+\o Setting var VIN = "1"
+\o Setting var cdb1 = "103f"
+\o Setting var cdb2 = "420f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "126f"
+\o Setting var cds2 = "0.48f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "45f"
+\o Setting var cgb2 = "128f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "26.5f"
+\o Setting var cgd2 = "179f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "274f"
+\o Setting var cgs2 = "781f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "4.7m"
+\o Setting var gm1 = "0.122m"
+\o Setting var gm2 = "25.9m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "98228"
+\o Setting var rds2 = "1439"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
 \o Setting var temperature = "27"
 \o Setting temp(T) = 27
 \o 
 \o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.69/1/Af/netlist
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/Closed_loop/netlist
 \o 
 \o 
 \o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.69/1/Af
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/Closed_loop
 \o 
 \o 
 \o *Info*    Creating Netlist for Point ID (3 1)
@@ -208,24 +223,25 @@
 \o Loading seCore.cxt 
 \o function ansCdlCompPrim redefined
 \o function ansCdlCompPrim redefined
-\# [19:08:31.337576] periodic Lic check successful
-\# [19:08:31.337578] Feature usage summary:
-\o Begin Incremental Netlisting Nov 20 19:08:31 2026
+\# [08:59:05.460240] Periodic Lic check successful
+\# [08:59:05.460242] Feature usage summary:
+\o Begin Incremental Netlisting Dec  9 08:59:05 2026
 \o Loading json.cxt 
-\o End netlisting Nov 20 19:08:31 2026
+\o End netlisting Dec  9 08:59:05 2026
 \o 
 \o Netlisting Statistics:
-\o 	Number of components:   10
+\o 	Number of components:   19
 \o 
-\o 	Elapsed time:          1.0s (10.00/s)
+\o 	Elapsed time:          0.0s
 \o Errors: 0	Warnings: 0
 \o       ...successful.
 \o compose simulator input file...
 \o       ...successful.
 \o 
-\o *Info*    Running simulation on testbench [ Af ] for Point ID (3 1).
+\o *Info*    Running simulation on testbench [ Closed_loop ] for Point
+\o           ID (3 1).
 \o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.69/1/Af/psf.
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/Closed_loop/psf.
 \o compose simulator input file...
 \o       ...successful.
 \o start simulator if needed...
@@ -235,14 +251,15 @@
 \o name, or any value in the "Results" tab of the Outputs section and 
 \o choose "Output Log" menu option.
 \o Loading paraplot.cxt 
-\# Memory report: using         458 MB, process size 2,261 MB at UTC 2026.11.20 19:08:33.081
+\# Memory report: using         458 MB, process size 2,261 MB at UTC 2026.12.09 08:59:07.277
 \o INFO (ADE-3071): Simulation completed successfully.
 \o reading simulation data...
 \o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (3 1) on testbench [ Af ].
+\o *Info*    Run complete for Point ID (3 1) on testbench [ Closed_loop
+\o           ].
 \o 
 \o 
 \o 
@@ -255,17 +272,17 @@
 \o 
 \o *Info*    Configuring the session ...
 \o 
-\o 	Library      = LAB3
-\o 	Cell         = Shunt
+\o 	Library      = TEST
+\o 	Cell         = ex2
 \o 	View         = schematic
 \o 	Simulator    = spectre
 \o 	State Path   = $AXL_SETUPDB_DIR/test_states
-\o 	State Name   = LoopGain_Af:1_state_Interactive.69
-\o 	Results DB   = /home/saul/projects/FIL3601/LAB3/Shunt/adexl/results/data/Interactive.69.rdb
-\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.69/1/LoopGain
-\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data
+\o 	State Name   = Asymptotic_Closed_loop:1_state_Interactive.95
+\o 	Results DB   = /home/saul/projects/FIL3601/TEST/ex2/adexl/results/data/Interactive.95.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/Asymptotic
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data
 \o 	Project Dir  = /home/saul/projects/FIL3601/Sim
-\o 	Setup DB loc = /home/saul/projects/FIL3601/LAB3/Shunt/adexl
+\o 	Setup DB loc = /home/saul/projects/FIL3601/TEST/ex2/adexl
 \o 	File Encoding = 0
 \o 
 \o 
@@ -277,38 +294,52 @@
 \o 
 \o 
 \o 
-\o *Info*    Run start for Point ID (3 1) on testbench [ LoopGain ].
+\o *Info*    Run start for Point ID (3 1) on testbench [ Asymptotic ].
 \o 
 \o Resetting statistical vars
 \o 
 \o *Info*    Setting parameter values ...
 \o 
-\o Setting var IS = "0"
-\o Setting var IT = "1"
-\o Setting var cdb1 = "160f"
-\o Setting var cdb2 = "36.3f"
-\o Setting var cds1 = "46.01f"
-\o Setting var cds2 = "0"
-\o Setting var cgb1 = "160.37f"
-\o Setting var cgb2 = "36.3f"
-\o Setting var cgd1 = "26.40f"
-\o Setting var cgd2 = "25.6f"
-\o Setting var cgs1 = "112.78f"
-\o Setting var cgs2 = "28.61f"
-\o Setting var gm = "0.227m"
-\o Setting var gm1 = "0"
-\o Setting var gm2 = "0.2291m"
-\o Setting var rds1 = "23893065.17"
-\o Setting var rds2 = "200823"
+\o Setting var IT = "0"
+\o Setting var VIN = "1"
+\o Setting var cdb1 = "103f"
+\o Setting var cdb2 = "420f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "126f"
+\o Setting var cds2 = "0.48f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "45f"
+\o Setting var cgb2 = "128f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "26.5f"
+\o Setting var cgd2 = "179f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "274f"
+\o Setting var cgs2 = "781f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "4.7m"
+\o Setting var gm1 = "1000"
+\o Setting var gm2 = "25.9m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "98228"
+\o Setting var rds2 = "1439"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
 \o Setting var temperature = "27"
 \o Setting temp(T) = 27
 \o 
 \o *Info*    Netlist Directory =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.69/1/LoopGain/netlist
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/Asymptotic/netlist
 \o 
 \o 
 \o *Info*    Data Directory    =
-\o           /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.69/1/LoopGain
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/Asymptotic
 \o 
 \o 
 \o *Info*    Creating Netlist for Point ID (3 1)
@@ -316,22 +347,25 @@
 \o generate netlist...
 \o function ansCdlCompPrim redefined
 \o function ansCdlCompPrim redefined
-\o Begin Incremental Netlisting Nov 20 19:08:35 2026
-\o End netlisting Nov 20 19:08:35 2026
+\o Begin Incremental Netlisting Dec  9 08:59:08 2026
+\o End netlisting Dec  9 08:59:08 2026
 \o 
 \o Netlisting Statistics:
-\o 	Number of components:   10
+\o 	Number of components:   19
 \o 
 \o 	Elapsed time:          0.0s
 \o Errors: 0	Warnings: 0
 \o       ...successful.
 \o compose simulator input file...
 \o       ...successful.
+\# Available memory:        408,353 MB at UTC 2026.12.09 08:59:09.279
+\# Memory report: Maximum memory size now 408,824 MB at UTC 2026.12.09 08:59:09.279
+\# Thread usage report: 54 active threads, active load 1.40 at UTC 2026.12.09 08:59:09.279
 \o 
-\o *Info*    Running simulation on testbench [ LoopGain ] for Point ID
+\o *Info*    Running simulation on testbench [ Asymptotic ] for Point ID
 \o           (3 1).
 \o 
-\o Delete psf data in /home/saul/projects/FIL3601/Sim/LAB3/Shunt/adexl/results/data/Interactive.69/1/LoopGain/psf.
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/Asymptotic/psf.
 \o compose simulator input file...
 \o       ...successful.
 \o start simulator if needed...
@@ -340,16 +374,720 @@
 \o To view the simulator output, right-click on the test name, result 
 \o name, or any value in the "Results" tab of the Outputs section and 
 \o choose "Output Log" menu option.
-\# Available memory:        426,695 MB at UTC 2026.11.20 19:08:35.888
-\# Memory report: Maximum memory size now 427,165 MB at UTC 2026.11.20 19:08:35.888
-\# Thread usage report: 54 active threads, active load 1.40 at UTC 2026.11.20 19:08:35.888
 \o INFO (ADE-3071): Simulation completed successfully.
 \o reading simulation data...
 \o       ...successful.
 \o *Info*    Client has finished evaluating ... 
 \o 
 \o 
-\o *Info*    Run complete for Point ID (3 1) on testbench [ LoopGain ].
+\o *Info*    Run complete for Point ID (3 1) on testbench [ Asymptotic ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = TEST
+\o 	Cell         = ex2
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = AB_Asymptotic:1_state_Interactive.95
+\o 	Results DB   = /home/saul/projects/FIL3601/TEST/ex2/adexl/results/data/Interactive.95.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/AB
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/TEST/ex2/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 1) on testbench [ AB ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IT = "1"
+\o Setting var VIN = "0"
+\o Setting var cdb1 = "103f"
+\o Setting var cdb2 = "420f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "126f"
+\o Setting var cds2 = "0.48f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "45f"
+\o Setting var cgb2 = "128f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "26.5f"
+\o Setting var cgd2 = "179f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "274f"
+\o Setting var cgs2 = "781f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "4.7m"
+\o Setting var gm1 = "0"
+\o Setting var gm2 = "25.9m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "98228"
+\o Setting var rds2 = "1439"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/AB/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/AB
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 1)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Dec  9 08:59:11 2026
+\o End netlisting Dec  9 08:59:11 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   19
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ AB ] for Point ID (3 1).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/AB/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 1) on testbench [ AB ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = TEST
+\o 	Cell         = ex2
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = root_locus_Closed_loop:1_state_Interactive.95
+\o 	Results DB   = /home/saul/projects/FIL3601/TEST/ex2/adexl/results/data/Interactive.95.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/root_locus
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/TEST/ex2/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (3 1) on testbench [ root_locus ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IT = "0"
+\o Setting var VIN = "1"
+\o Setting var cdb1 = "103f"
+\o Setting var cdb2 = "420f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "126f"
+\o Setting var cds2 = "0.48f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "45f"
+\o Setting var cgb2 = "128f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "26.5f"
+\o Setting var cgd2 = "179f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "274f"
+\o Setting var cgs2 = "781f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "4.7m"
+\o Setting var gm1 = "0.122m"
+\o Setting var gm2 = "25.9m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "98228"
+\o Setting var rds2 = "1439"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/root_locus/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/root_locus
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (3 1)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Dec  9 08:59:14 2026
+\o End netlisting Dec  9 08:59:14 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   19
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ root_locus ] for Point ID
+\o           (3 1).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.95/1/root_locus/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (3 1) on testbench [ root_locus ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = TEST
+\o 	Cell         = ex2
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = Closed_loop_spectre_state1_Interactive.96
+\o 	Results DB   = /home/saul/projects/FIL3601/TEST/ex2/adexl/results/data/Interactive.96.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/Closed_loop
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/TEST/ex2/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (4 1) on testbench [ Closed_loop ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IT = "0"
+\o Setting var VIN = "1"
+\o Setting var cdb1 = "103f"
+\o Setting var cdb2 = "420f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "126f"
+\o Setting var cds2 = "0.48f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "45f"
+\o Setting var cgb2 = "128f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "26.5f"
+\o Setting var cgd2 = "179f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "274f"
+\o Setting var cgs2 = "781f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "4.7m"
+\o Setting var gm1 = "0.122m"
+\o Setting var gm2 = "25.9m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "98228"
+\o Setting var rds2 = "1439"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/Closed_loop/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/Closed_loop
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (4 1)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Dec  9 09:00:11 2026
+\o End netlisting Dec  9 09:00:11 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   19
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ Closed_loop ] for Point
+\o           ID (4 1).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/Closed_loop/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (4 1) on testbench [ Closed_loop
+\o           ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = TEST
+\o 	Cell         = ex2
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = Asymptotic_Closed_loop:1_state_Interactive.96
+\o 	Results DB   = /home/saul/projects/FIL3601/TEST/ex2/adexl/results/data/Interactive.96.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/Asymptotic
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/TEST/ex2/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (4 1) on testbench [ Asymptotic ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IT = "0"
+\o Setting var VIN = "1"
+\o Setting var cdb1 = "103f"
+\o Setting var cdb2 = "420f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "126f"
+\o Setting var cds2 = "0.48f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "45f"
+\o Setting var cgb2 = "128f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "26.5f"
+\o Setting var cgd2 = "179f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "274f"
+\o Setting var cgs2 = "781f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "4.7m"
+\o Setting var gm1 = "1000"
+\o Setting var gm2 = "25.9m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "98228"
+\o Setting var rds2 = "1439"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/Asymptotic/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/Asymptotic
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (4 1)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Dec  9 09:00:14 2026
+\o End netlisting Dec  9 09:00:14 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   19
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ Asymptotic ] for Point ID
+\o           (4 1).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/Asymptotic/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (4 1) on testbench [ Asymptotic ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = TEST
+\o 	Cell         = ex2
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = AB_Asymptotic:1_state_Interactive.96
+\o 	Results DB   = /home/saul/projects/FIL3601/TEST/ex2/adexl/results/data/Interactive.96.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/AB
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/TEST/ex2/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (4 1) on testbench [ AB ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IT = "1"
+\o Setting var VIN = "0"
+\o Setting var cdb1 = "103f"
+\o Setting var cdb2 = "420f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "126f"
+\o Setting var cds2 = "0.48f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "45f"
+\o Setting var cgb2 = "128f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "26.5f"
+\o Setting var cgd2 = "179f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "274f"
+\o Setting var cgs2 = "781f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "4.7m"
+\o Setting var gm1 = "0"
+\o Setting var gm2 = "25.9m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "98228"
+\o Setting var rds2 = "1439"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/AB/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/AB
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (4 1)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Dec  9 09:00:17 2026
+\o End netlisting Dec  9 09:00:17 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   19
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ AB ] for Point ID (4 1).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/AB/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (4 1) on testbench [ AB ].
+\o 
+\o 
+\o 
+\o 
+\o 
+\o Simulation design variables differ from those on the cellView,
+\o they have been saved in the file "/tmp/saved-design-variables".
+\o To save future changes, copy variables to cellView before exiting.
+\o 
+\o 
+\o *Info*    Configuring the session ...
+\o 
+\o 	Library      = TEST
+\o 	Cell         = ex2
+\o 	View         = schematic
+\o 	Simulator    = spectre
+\o 	State Path   = $AXL_SETUPDB_DIR/test_states
+\o 	State Name   = root_locus_Closed_loop:1_state_Interactive.96
+\o 	Results DB   = /home/saul/projects/FIL3601/TEST/ex2/adexl/results/data/Interactive.96.rdb
+\o 	Results Dir  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/root_locus
+\o 	Results Loc  = /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data
+\o 	Project Dir  = /home/saul/projects/FIL3601/Sim
+\o 	Setup DB loc = /home/saul/projects/FIL3601/TEST/ex2/adexl
+\o 	File Encoding = 0
+\o 
+\o 
+\o 
+\o *Info*    The auto suspension is disabled.
+\o 
+\o 
+\o 
+\o 
+\o 
+\o 
+\o *Info*    Run start for Point ID (4 1) on testbench [ root_locus ].
+\o 
+\o Resetting statistical vars
+\o 
+\o *Info*    Setting parameter values ...
+\o 
+\o Setting var IT = "0"
+\o Setting var VIN = "1"
+\o Setting var cdb1 = "103f"
+\o Setting var cdb2 = "420f"
+\o Setting var cdb3 = "79.52f"
+\o Setting var cdb4 = "66f"
+\o Setting var cds1 = "126f"
+\o Setting var cds2 = "0.48f"
+\o Setting var cds3 = "184.79f"
+\o Setting var cds4 = "0.77f"
+\o Setting var cgb1 = "45f"
+\o Setting var cgb2 = "128f"
+\o Setting var cgb3 = "84.34f"
+\o Setting var cgb4 = "178f"
+\o Setting var cgd1 = "26.5f"
+\o Setting var cgd2 = "179f"
+\o Setting var cgd3 = "13.22f"
+\o Setting var cgd4 = "25.65f"
+\o Setting var cgs1 = "274f"
+\o Setting var cgs2 = "781f"
+\o Setting var cgs3 = "372.5f"
+\o Setting var cgs4 = "317f"
+\o Setting var gm = "4.7m"
+\o Setting var gm1 = "0.122m"
+\o Setting var gm2 = "25.9m"
+\o Setting var gm3 = "0.319m"
+\o Setting var gm4 = "97u"
+\o Setting var rds1 = "98228"
+\o Setting var rds2 = "1439"
+\o Setting var rds3 = "13.043M"
+\o Setting var rds4 = "2.355M"
+\o Setting var temperature = "27"
+\o Setting temp(T) = 27
+\o 
+\o *Info*    Netlist Directory =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/root_locus/netlist
+\o 
+\o 
+\o *Info*    Data Directory    =
+\o           /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/root_locus
+\o 
+\o 
+\o *Info*    Creating Netlist for Point ID (4 1)
+\o 
+\o generate netlist...
+\o function ansCdlCompPrim redefined
+\o function ansCdlCompPrim redefined
+\o Begin Incremental Netlisting Dec  9 09:00:20 2026
+\o End netlisting Dec  9 09:00:20 2026
+\o 
+\o Netlisting Statistics:
+\o 	Number of components:   19
+\o 
+\o 	Elapsed time:          0.0s
+\o Errors: 0	Warnings: 0
+\o       ...successful.
+\o compose simulator input file...
+\o       ...successful.
+\o 
+\o *Info*    Running simulation on testbench [ root_locus ] for Point ID
+\o           (4 1).
+\o 
+\o Delete psf data in /home/saul/projects/FIL3601/Sim/TEST/ex2/adexl/results/data/Interactive.96/1/root_locus/psf.
+\o compose simulator input file...
+\o       ...successful.
+\o start simulator if needed...
+\o       ...successful.
+\o simulate...
+\o To view the simulator output, right-click on the test name, result 
+\o name, or any value in the "Results" tab of the Outputs section and 
+\o choose "Output Log" menu option.
+\o INFO (ADE-3071): Simulation completed successfully.
+\o reading simulation data...
+\o       ...successful.
+\o *Info*    Client has finished evaluating ... 
+\o 
+\o 
+\o *Info*    Run complete for Point ID (4 1) on testbench [ root_locus ].
 \o 
 \o 
 \o 

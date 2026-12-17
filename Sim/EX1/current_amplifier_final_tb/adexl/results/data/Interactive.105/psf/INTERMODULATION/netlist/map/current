@@ -1,0 +1,20 @@
+( ( nil
+  version "2.1"
+  mapType "incremental"
+  blockName "current_amplifier_final_tb"
+  repList "spectre cmos_sch cmos.sch schematic veriloga"
+  stopList "spectre"
+  globalList "gnd!"
+  hierDelim "."
+  netlistDir "/home/saul/projects/FIL3601/Sim/EX1/current_amplifier_final_tb/adexl/results/data/Interactive.105/1/INTERMODULATION/netlist"
+ )
+( net
+( "gnd!" "0" )
+ )
+( model
+( "EX1/current_amplifier_final/schematic" "current_amplifier_final" )
+( "EX1/current_amplifier_final_tb/schematic" "current_amplifier_final_tb" )
+ )
+( "current_amplifier_final_tb" "ihnl/cds1/map" )
+( "current_amplifier_final" "ihnl/cds0/map" )
+ )

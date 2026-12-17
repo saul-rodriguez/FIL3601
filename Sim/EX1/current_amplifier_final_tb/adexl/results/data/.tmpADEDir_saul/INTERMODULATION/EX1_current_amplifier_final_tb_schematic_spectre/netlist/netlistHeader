@@ -1,0 +1,7 @@
+// Generated for: spectre
+// Design Netlist Generated on: Dec  9 10:37:16 2026
+// Design library name: EX1
+// Design cell name: current_amplifier_final_tb
+// Design view name: schematic
+simulator lang=spectre
+global 0

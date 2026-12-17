@@ -1,0 +1,21 @@
+CADENCE IHNL11140
+$model
+EX1/current_amplifier_final_tb/schematic current_amplifier_final_tb
+EX1/current_amplifier_final/schematic current_amplifier_final
+$endmodel
+$net
+gnd! 0
+$endnet
+$param
+BIAS_PULSE BIAS_PULSE
+IN_PULSE IN_PULSE
+IN IN
+AMP1 AMP1
+IN_DC IN_DC
+VDD VDD
+FREQ1 FREQ1
+temperature temperature
+AMP2 AMP2
+VDD_PULSE VDD_PULSE
+FREQ2 FREQ2
+$endparam

@@ -1,0 +1,11 @@
+HEADER
+"PSFversion" "1.00"
+"I0n" "current_amplifier_final"
+"R3n R0n" "analogLib_res_spectre"
+"C3n C0n" "analogLib_cap_spectre"
+"I2n" "analogLib_isin_spectre"
+"V9n" "analogLib_vdc_spectre"
+"I30n" "analogLib_idc_spectre"
+"IPRB0n" "analogLib_iprobe_spectre"
+"V0n" "analogLib_vpulse_spectre"
+"I3n I1n" "analogLib_ipulse_spectre"

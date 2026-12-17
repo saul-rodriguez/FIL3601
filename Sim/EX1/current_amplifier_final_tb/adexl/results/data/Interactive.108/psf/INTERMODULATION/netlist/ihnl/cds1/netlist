@@ -1,0 +1,20 @@
+
+// Library name: EX1
+// Cell name: current_amplifier_final_tb
+// View name: schematic
+I0 (BI IN OUT VDD 0) current_amplifier_final
+R3 (net2 0) resistor r=50
+R0 (net4 0) resistor r=10k
+C3 (IN net4) capacitor c=1u
+C0 (net4 0) capacitor c=10p
+I2 (0 net4) isource dc=IN_DC mag=IN type=sine xfmag=1 ampl=AMP1 freq=FREQ1 \
+        ampl2=AMP2 freq2=FREQ2
+V9 (net3 0) vsource dc=VDD xfmag=1 type=dc
+I30 (VDD BI) isource dc=10u type=dc
+IPRB0 (OUT net2) iprobe
+V0 (VDD net3) vsource type=pulse val0=0 val1=VDD_PULSE period=20.0 \
+        delay=1u rise=1p fall=1p width=10
+I3 (VDD BI) isource type=pulse val0=0 val1=BIAS_PULSE period=1 delay=20m \
+        rise=1p fall=1p width=500.0m
+I1 (0 net4) isource type=pulse val0=0 val1=IN_PULSE period=1 delay=1u \
+        rise=1p fall=1p width=500.0m
